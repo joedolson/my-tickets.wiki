@@ -16,7 +16,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-settings.php:518](https://github.com/joedolson/my-tickets/blob/master/src/mt-settings.php#L518)
+- [src/mt-settings.php:516](https://github.com/joedolson/my-tickets/blob/master/src/mt-settings.php#L516)
 ```php
 apply_filters( 'mt_license_fields', '' )
 ```

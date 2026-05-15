@@ -25,13 +25,9 @@ add_filter(
 - *`{array}`* `$cart` Shopping cart contents.
 - *`{string}`* `$gateway` Gateway in use.
 
-## Returns
-
-`{array}` 
-
 ## Files
 
-- [src/mt-settings.php:440](https://github.com/joedolson/my-tickets/blob/master/src/mt-settings.php#L440)
+- [src/mt-settings.php:438](https://github.com/joedolson/my-tickets/blob/master/src/mt-settings.php#L438)
 ```php
 apply_filters( 'mt_cart_custom_fields', array(), array(), 'tags' )
 ```
