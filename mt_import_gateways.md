@@ -15,7 +15,7 @@ add_filter(
 
 ## Parameters
 
-- `array` Associative array of strings identifying the gateway's loading file without the .php extension. Other variable names: `$mt_import_gateways`
+- `array` $gateways Array of strings identifying the gateway's loading file without the .php extension. Other variable names: `$mt_import_gateways`
 
 ## Returns
 

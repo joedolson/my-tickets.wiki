@@ -25,7 +25,7 @@ add_action(
 
 ## Files
 
-- [src/mt-templating.php:1035](https://github.com/joedolson/my-tickets/blob/master/src/mt-templating.php#L1035)
+- [src/mt-templating.php:1033](https://github.com/joedolson/my-tickets/blob/master/src/mt-templating.php#L1033)
 ```php
 do_action( 'mt_ticket_verified', $verified, $is_used, $payment_id, $ticket_id )
 ```

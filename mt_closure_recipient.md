@@ -8,7 +8,7 @@ add_filter(
    'mt_closure_recipient',
     function(
         string $email,
-        {id} $event
+        int $event
     ) {
         // Your code here.
         return $email;
@@ -21,7 +21,7 @@ add_filter(
 ## Parameters
 
 - *`string`* `$email` Email address of recipient.
-- *`{id}`* `$event` Event Post ID.
+- *`int`* `$event` Event Post ID.
 
 ## Returns
 

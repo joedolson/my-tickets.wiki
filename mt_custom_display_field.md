@@ -8,7 +8,7 @@ add_filter(
    'mt_custom_display_field',
     function(
         string $output_html.,
-        {mixed} $data,
+        mixed $data,
         string $name
     ) {
         // Your code here.
@@ -22,7 +22,7 @@ add_filter(
 ## Parameters
 
 - *`string`* `$output_html.` Default empty string.
-- *`{mixed}`* `$data` Saved data from post meta.
+- *`mixed`* `$data` Saved data from post meta.
 - *`string`* `$name` Field name array key.
 
 ## Returns

@@ -8,7 +8,7 @@ add_filter(
    'mt_modify_email_body',
     function(
         string $email,
-        {id} $event = null
+        int $event = null
     ) {
         // Your code here.
         return $email;
@@ -19,7 +19,7 @@ add_filter(
 ## Parameters
 
 - *`string`* `$email` Email address of recipient.
-- *`{id}`* `$event` Event Post ID.
+- *`int`* `$event` Event Post ID.
 
 ## Files
 

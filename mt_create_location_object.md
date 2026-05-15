@@ -7,7 +7,7 @@ Filter location objects saved with events. Expects a My Calendar structured loca
 add_filter(
    'mt_create_location_object',
     function(
-        {false} $location,
+        false|object $location,
         int $location_id
     ) {
         // Your code here.
@@ -20,16 +20,12 @@ add_filter(
 
 ## Parameters
 
-- *`{false}`* `$location` Default location object.
+- *`false|object`* `$location` Replace the default location object. Default false.
 - *`int`* `$location_id` ID value saved in post meta _mc_event_location.
-
-## Returns
-
-`{object|false}` 
 
 ## Files
 
-- [src/mt-templating.php:898](https://github.com/joedolson/my-tickets/blob/master/src/mt-templating.php#L898)
+- [src/mt-templating.php:896](https://github.com/joedolson/my-tickets/blob/master/src/mt-templating.php#L896)
 ```php
 apply_filters( 'mt_create_location_object', false, $location_id )
 ```

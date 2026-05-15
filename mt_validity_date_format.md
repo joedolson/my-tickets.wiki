@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-templating.php:1081](https://github.com/joedolson/my-tickets/blob/master/src/mt-templating.php#L1081)
+- [src/mt-templating.php:1079](https://github.com/joedolson/my-tickets/blob/master/src/mt-templating.php#L1079)
 ```php
 apply_filters( 'mt_validity_date_format', $format, $event_data )
 ```
