@@ -7,8 +7,8 @@ Filter the submit button text.
 add_filter(
    'mt_submit_button_text',
     function(
-        {string} $text,
-        {string} $current_gate
+        string $text,
+        string $current_gate
     ) {
         // Your code here.
         return $text;
@@ -20,8 +20,8 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$text` Submit button text.
-- *`{string}`* `$current_gate` Active gateway.
+- *`string`* `$text` Submit button text.
+- *`string`* `$current_gate` Active gateway.
 
 ## Returns
 

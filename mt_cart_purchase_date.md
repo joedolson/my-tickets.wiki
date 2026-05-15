@@ -6,7 +6,7 @@ HTML formatting of purchase date on receipts.
 ```php
 add_filter(
    'mt_cart_purchase_date',
-    function( {string} $format ) {
+    function( string $format ) {
         // Your code here.
         return $format;
     }
@@ -15,11 +15,11 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$format` HTML formatted string with date format placeholders.
+- *`string`* `$format` HTML formatted string with date format placeholders.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 

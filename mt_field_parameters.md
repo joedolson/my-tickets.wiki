@@ -7,8 +7,8 @@ Modify a custom field's characteristics prior to rendering.
 add_filter(
    'mt_field_parameters',
     function(
-        {array} $field,
-        {int} $event_id
+        array $field,
+        int $event_id
     ) {
         // Your code here.
         return $field;
@@ -20,12 +20,12 @@ add_filter(
 
 ## Parameters
 
-- *`{array}`* `$field` Array of field information.
-- *`{int}`* `$event_id` The event being rendered.
+- *`array`* `$field` Array of field information.
+- *`int`* `$event_id` The event being rendered.
 
 ## Returns
 
-`{array}` 
+`array` 
 
 ## Files
 

@@ -7,8 +7,8 @@ Filter QRCode configuration options passed to QROptions. See https://github.com/
 add_filter(
    'mt_qrcode_options',
     function(
-        {array} $qrcode,
-        {string} $ticket_id
+        array $qrcode,
+        string $ticket_id
     ) {
         // Your code here.
         return $qrcode;
@@ -20,12 +20,12 @@ add_filter(
 
 ## Parameters
 
-- *`{array}`* `$qrcode` Array of configuration options.
-- *`{string}`* `$ticket_id` ID of the current ticket.
+- *`array`* `$qrcode` Array of configuration options.
+- *`string`* `$ticket_id` ID of the current ticket.
 
 ## Returns
 
-`{array}` 
+`array` 
 
 ## Files
 

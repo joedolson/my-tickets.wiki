@@ -6,7 +6,7 @@ Filter the wrapper styles used for HTML email messages.
 ```php
 add_filter(
    'mt_html_email_wrapper_styles',
-    function( {string} $styles ) {
+    function( string $styles ) {
         // Your code here.
         return $styles;
     }
@@ -15,11 +15,11 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$styles` HTML styles.
+- *`string`* `$styles` HTML styles.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 

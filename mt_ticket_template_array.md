@@ -6,7 +6,7 @@ Filter the data used to draw event templates in the [tickets] shortcode.
 ```php
 add_filter(
    'mt_ticket_template_array',
-    function( {array} $data ) {
+    function( array $data ) {
         // Your code here.
         return $data;
     }
@@ -15,11 +15,11 @@ add_filter(
 
 ## Parameters
 
-- *`{array}`* `$data` Merged array of stored event data and post object as array.
+- *`array`* `$data` Merged array of stored event data and post object as array.
 
 ## Returns
 
-`{array}` 
+`array` 
 
 ## Files
 

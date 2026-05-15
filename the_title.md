@@ -7,8 +7,8 @@ Filter the event title as shown on tickets.
 add_filter(
    'the_title',
     function(
-        {string} $post_title,
-        {object} $ticket
+        string $post_title,
+        object $ticket
     ) {
         // Your code here.
         return $post_title;
@@ -20,12 +20,12 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$post_title` The event title.
-- *`{object}`* `$ticket` The ticket object.
+- *`string`* `$post_title` The event title.
+- *`object`* `$ticket` The ticket object.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 

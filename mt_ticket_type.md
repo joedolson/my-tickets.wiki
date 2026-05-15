@@ -7,8 +7,8 @@ Filter the ticket type label shown on tickets.
 add_filter(
    'mt_ticket_type',
     function(
-        {string} $label,
-        {string} $type
+        string $label,
+        string $type
     ) {
         // Your code here.
         return $label;
@@ -20,12 +20,12 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$label` Label defined from settings.
-- *`{string}`* `$type` Ticket type key.
+- *`string`* `$label` Label defined from settings.
+- *`string`* `$type` Ticket type key.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 

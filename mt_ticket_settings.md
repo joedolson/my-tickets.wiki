@@ -7,10 +7,10 @@ Filter value data about a specific type of ticket.
 add_filter(
    'mt_ticket_settings',
     function(
-        {array} $ticket_type,
-        {array} $pricing,
-        {int} $event_id,
-        {string} $type
+        array $ticket_type,
+        array $pricing,
+        int $event_id,
+        string $type
     ) {
         // Your code here.
         return $ticket_type;
@@ -22,10 +22,10 @@ add_filter(
 
 ## Parameters
 
-- *`{array}`* `$ticket_type` Price and availability for a ticket type.
-- *`{array}`* `$pricing` Full pricing array being iterated.
-- *`{int}`* `$event_id` Event ID.
-- *`{string}`* `$type` Current ticket type.
+- *`array`* `$ticket_type` Price and availability for a ticket type.
+- *`array`* `$pricing` Full pricing array being iterated.
+- *`int`* `$event_id` Event ID.
+- *`string`* `$type` Current ticket type.
 
 ## Files
 

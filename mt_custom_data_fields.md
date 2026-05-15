@@ -7,9 +7,9 @@ Show custom fields/content in event creation inside My Calendar. Inserted at the
 add_filter(
    'mt_custom_data_fields',
     function(
-        {string} $form,
-        {array} $registration,
-        {object} $data
+        string $form,
+        array $registration,
+        object $data
     ) {
         // Your code here.
         return $form;
@@ -21,13 +21,13 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$form` HTML Output. Default empty.
-- *`{array}`* `$registration` Saved event data.
-- *`{object}`* `$data` Event data.
+- *`string`* `$form` HTML Output. Default empty.
+- *`array`* `$registration` Saved event data.
+- *`object`* `$data` Event data.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 

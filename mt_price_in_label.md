@@ -7,8 +7,8 @@ Filter whether the price should be shown in the label or as an aria-described fi
 add_filter(
    'mt_price_in_label',
     function(
-        {false} $price_in_label,
-        {int} $event_id
+        bool $price_in_label,
+        int $event_id
     ) {
         // Your code here.
         return $price_in_label;
@@ -20,16 +20,16 @@ add_filter(
 
 ## Parameters
 
-- *`{false}`* `$price_in_label` Default false.
-- *`{int}`* `$event_id` Event ID.
+- *`bool`* `$price_in_label` Default false.
+- *`int`* `$event_id` Event ID.
 
 ## Returns
 
-`{bool}` 
+`bool` 
 
 ## Files
 
-- [src/mt-add-to-cart.php:794](https://github.com/joedolson/my-tickets/blob/master/src/mt-add-to-cart.php#L794)
+- [src/mt-add-to-cart.php:792](https://github.com/joedolson/my-tickets/blob/master/src/mt-add-to-cart.php#L792)
 ```php
 apply_filters( 'mt_price_in_label', false, $event_id )
 ```

@@ -7,8 +7,8 @@ Filter payment data before saving results into database and sending notification
 add_filter(
    'mt_filter_payment_data',
     function(
-        {array} $data,
-        {array} $post
+        array $data,
+        array $post
     ) {
         // Your code here.
         return $data;
@@ -20,12 +20,12 @@ add_filter(
 
 ## Parameters
 
-- *`{array}`* `$data` Payment Details.
-- *`{array}`* `$post` Data sent to My Tickets from payment gateway.
+- *`array`* `$data` Payment Details.
+- *`array`* `$post` Data sent to My Tickets from payment gateway.
 
 ## Returns
 
-`{array}` 
+`array` 
 
 ## Files
 

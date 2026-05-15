@@ -7,8 +7,8 @@ Filter updated settings messages appended to the 'My Tickets: Ticketing Defaults
 add_filter(
    'mt_ticketing_update_settings',
     function(
-        {string} $messages,
-        {array} $post
+        string $messages,
+        array $post
     ) {
         // Your code here.
         return $messages;
@@ -20,12 +20,12 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$messages` Text string with updated settings messages. Default empty string.
-- *`{array}`* `$post` Array of settings passed to function.
+- *`string`* `$messages` Text string with updated settings messages. Default empty string.
+- *`array`* `$post` Array of settings passed to function.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 

@@ -7,8 +7,8 @@ Set a ticket type as only available to administrators. Return true to hide ticke
 add_filter(
    'mt_admin_only_ticket',
     function(
-        {false} $admin_only,
-        {string} $type
+        bool $admin_only,
+        string $type
     ) {
         // Your code here.
         return $admin_only;
@@ -20,16 +20,16 @@ add_filter(
 
 ## Parameters
 
-- *`{false}`* `$admin_only` False to indicate a ticket type is available to the public.
-- *`{string}`* `$type` Ticket type key.
+- *`bool`* `$admin_only` False to indicate a ticket type is available to the public.
+- *`string`* `$type` Ticket type key.
 
 ## Returns
 
-`{bool}` 
+`bool` 
 
 ## Files
 
-- [src/mt-add-to-cart.php:964](https://github.com/joedolson/my-tickets/blob/master/src/mt-add-to-cart.php#L964)
+- [src/mt-add-to-cart.php:962](https://github.com/joedolson/my-tickets/blob/master/src/mt-add-to-cart.php#L962)
 ```php
 apply_filters( 'mt_admin_only_ticket', false, $type )
 ```

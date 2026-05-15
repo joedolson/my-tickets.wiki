@@ -7,8 +7,8 @@ Append custom field data at end of the payment information sidebar, inside the '
 add_filter(
    'mt_show_in_payment_fields',
     function(
-        {string} $other_data,
-        {int} $post_id
+        string $other_data,
+        int $post_id
     ) {
         // Your code here.
         return $other_data;
@@ -20,8 +20,8 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$other_data` HTML output. Default empty string.
-- *`{int}`* `$post_id` Current post/payment ID.
+- *`string`* `$other_data` HTML output. Default empty string.
+- *`int`* `$post_id` Current post/payment ID.
 
 ## Files
 

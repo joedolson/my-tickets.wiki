@@ -6,7 +6,7 @@ Filter gateway settings fields.
 ```php
 add_filter(
    'mt_setup_gateways',
-    function( {array} $gateways ) {
+    function( array $gateways ) {
         // Your code here.
         return $gateways;
     }
@@ -15,7 +15,7 @@ add_filter(
 
 ## Parameters
 
-- *`{array}`* `$gateways` Array holding custom fields relevant to each payment gateway.
+- *`array`* `$gateways` Array holding custom fields relevant to each payment gateway.
 
 ## Files
 

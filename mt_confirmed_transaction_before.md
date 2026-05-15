@@ -7,10 +7,10 @@ Filter messages shown above a transaction that has been confirmed.
 add_filter(
    'mt_confirmed_transaction_before',
     function(
-        {string} $message,
-        {string} $receipt,
-        {array} $purchase,
-        {int} $post_id
+        string $message,
+        string $receipt,
+        array $purchase,
+        int $post_id
     ) {
         // Your code here.
         return $message;
@@ -22,14 +22,14 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$message` Default empty string.
-- *`{string}`* `$receipt` Receipt ID.
-- *`{array}`* `$purchase` Array of purchased tickets.
-- *`{int}`* `$post_id` Payment ID.
+- *`string`* `$message` Default empty string.
+- *`string`* `$receipt` Receipt ID.
+- *`array`* `$purchase` Array of purchased tickets.
+- *`int`* `$post_id` Payment ID.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 

@@ -7,8 +7,8 @@ Filter tickets remaining text for continuously sold events.
 add_filter(
    'mt_tickets_remaining_continuous_text',
     function(
-        {string} $remaining_continuous_text,
-        {int} $event_id
+        string $remaining_continuous_text,
+        int $event_id
     ) {
         // Your code here.
         return $remaining_continuous_text;
@@ -20,16 +20,16 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$remaining_continuous_text` Default text.
-- *`{int}`* `$event_id` Event ID.
+- *`string`* `$remaining_continuous_text` Default text.
+- *`int`* `$event_id` Event ID.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 
-- [src/mt-add-to-cart.php:857](https://github.com/joedolson/my-tickets/blob/master/src/mt-add-to-cart.php#L857)
+- [src/mt-add-to-cart.php:855](https://github.com/joedolson/my-tickets/blob/master/src/mt-add-to-cart.php#L855)
 ```php
 apply_filters( 'mt_tickets_remaining_continuous_text', $remaining_continuous_text, $event_id )
 ```

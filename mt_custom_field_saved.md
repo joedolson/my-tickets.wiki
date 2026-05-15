@@ -7,11 +7,11 @@ Execute a custom action when saving custom field data.
 add_action(
    'mt_custom_field_saved',
     function(
-        {int} $payment_id,
-        {int} $event_id,
-        {string} $name,
-        {array} $sanitized,
-        {array} $purchased
+        int $payment_id,
+        int $event_id,
+        string $name,
+        array $sanitized,
+        array $purchased
     ) {
         // Your code here.
     },
@@ -22,11 +22,11 @@ add_action(
 
 ## Parameters
 
-- *`{int}`* `$payment_id` Payment ID for this purchase.
-- *`{int}`* `$event_id` Event tickets purchased for.
-- *`{string}`* `$name` Custom field key being saved.
-- *`{array}`* `$sanitized` Data submitted by user post-sanitization.
-- *`{array}`* `$purchased` Full purchase data.
+- *`int`* `$payment_id` Payment ID for this purchase.
+- *`int`* `$event_id` Event tickets purchased for.
+- *`string`* `$name` Custom field key being saved.
+- *`array`* `$sanitized` Data submitted by user post-sanitization.
+- *`array`* `$purchased` Full purchase data.
 
 ## Files
 

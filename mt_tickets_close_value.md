@@ -7,9 +7,9 @@ Filter when online ticket sales should close based on availability. Default 0; s
 add_filter(
    'mt_tickets_close_value',
     function(
-        {int} $tickets_close_value,
-        {int} $event_id,
-        {array} $tickets_data
+        int $tickets_close_value,
+        int $event_id,
+        array $tickets_data
     ) {
         // Your code here.
         return $tickets_close_value;
@@ -21,13 +21,13 @@ add_filter(
 
 ## Parameters
 
-- *`{int}`* `$tickets_close_value` Number of tickets remaining that triggers sold out condition.
-- *`{int}`* `$event_id` Event ID.
-- *`{array}`* `$tickets_data` Data about sold and available tickets.
+- *`int`* `$tickets_close_value` Number of tickets remaining that triggers sold out condition.
+- *`int`* `$event_id` Event ID.
+- *`array`* `$tickets_data` Data about sold and available tickets.
 
 ## Returns
 
-`{int}` 
+`int` 
 
 ## Files
 

@@ -6,7 +6,7 @@ Filter ticketing options available.
 ```php
 add_filter(
    'mt_registration_tickets_options',
-    function( {array} $options ) {
+    function( array $options ) {
         // Your code here.
         return $options;
     }
@@ -15,11 +15,11 @@ add_filter(
 
 ## Parameters
 
-- *`{array}`* `$options` Array of available ticket types.
+- *`array`* `$options` Array of available ticket types.
 
 ## Returns
 
-`{array}` 
+`array` 
 
 ## Files
 

@@ -7,8 +7,8 @@ Filter hidden fields added to My Tickets add to cart form.
 add_filter(
    'mt_add_to_cart_hidden_fields',
     function(
-        {string} $hidden,
-        {int} $event_id
+        string $hidden,
+        int $event_id
     ) {
         // Your code here.
         return $hidden;
@@ -20,12 +20,12 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$hidden` HTML output. Default empty.
-- *`{int}`* `$event_id` Event ID.
+- *`string`* `$hidden` HTML output. Default empty.
+- *`int`* `$event_id` Event ID.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 

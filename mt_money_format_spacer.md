@@ -7,8 +7,8 @@ Filter the character used to separate the currency symbol from the value.
 add_filter(
    'mt_money_format_spacer',
     function(
-        {string} $space,
-        {string} $price
+        string $space,
+        string $price
     ) {
         // Your code here.
         return $space;
@@ -20,12 +20,12 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$space` Spacing character. Default empty string or single space.
-- *`{string}`* `$price` Formatted price without currency symbols.
+- *`string`* `$space` Spacing character. Default empty string or single space.
+- *`string`* `$price` Formatted price without currency symbols.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 

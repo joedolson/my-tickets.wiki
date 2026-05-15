@@ -7,15 +7,15 @@ Filter the add to cart input field.
 add_filter(
    'mt_add_to_cart_input',
     function(
-        {string} $input,
-        {string} $input_type,
-        {string} $type,
-        {int} $value,
-        {string} $attributes,
-        {string} $disable,
-        {int} $max,
-        {int} $available,
-        {int} $event_id
+        string $input,
+        string $input_type,
+        string $type,
+        int $value,
+        string $attributes,
+        string $disable,
+        int $max,
+        int $available,
+        int $event_id
     ) {
         // Your code here.
         return $input;
@@ -27,23 +27,23 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$input` Default input form field.
-- *`{string}`* `$input_type` Type of input requested.
-- *`{string}`* `$type` Event ticket type.
-- *`{int}`* `$value` Default value set.
-- *`{string}`* `$attributes` String of field attributes provided for input.
-- *`{string}`* `$disable` Attribute to set field as disabled.
-- *`{int}`* `$max` Max value allowed.
-- *`{int}`* `$available` Number of tickets available.
-- *`{int}`* `$event_id` Event ID.
+- *`string`* `$input` Default input form field.
+- *`string`* `$input_type` Type of input requested.
+- *`string`* `$type` Event ticket type.
+- *`int`* `$value` Default value set.
+- *`string`* `$attributes` String of field attributes provided for input.
+- *`string`* `$disable` Attribute to set field as disabled.
+- *`int`* `$max` Max value allowed.
+- *`int`* `$available` Number of tickets available.
+- *`int`* `$event_id` Event ID.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 
-- [src/mt-add-to-cart.php:696](https://github.com/joedolson/my-tickets/blob/master/src/mt-add-to-cart.php#L696)
+- [src/mt-add-to-cart.php:694](https://github.com/joedolson/my-tickets/blob/master/src/mt-add-to-cart.php#L694)
 ```php
 apply_filters(
 				'mt_add_to_cart_input',
@@ -59,7 +59,7 @@ apply_filters(
 			)
 ```
 
-- [src/mt-add-to-cart.php:801](https://github.com/joedolson/my-tickets/blob/master/src/mt-add-to-cart.php#L801)
+- [src/mt-add-to-cart.php:799](https://github.com/joedolson/my-tickets/blob/master/src/mt-add-to-cart.php#L799)
 ```php
 apply_filters(
 				'mt_add_to_cart_input',

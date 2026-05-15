@@ -7,11 +7,11 @@ Filter whether a particular event uses virtual inventory. Return 'virtual' to us
 add_filter(
    'mt_is_virtual_inventory',
     function(
-        {string},
-        {int} $event_id
+        string,
+        int $event_id
     ) {
         // Your code here.
-        return {string};
+        return string;
     },
     10,
     2
@@ -20,12 +20,12 @@ add_filter(
 
 ## Parameters
 
-- `{string}` $mt_inventory 'actual' or 'virtual'. Other variable names: `$mt_inventory`
-- *`{int}`* `$event_id` Event ID.
+- `string` $mt_inventory 'actual' or 'virtual'. Other variable names: `$mt_inventory`
+- *`int`* `$event_id` Event ID.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 

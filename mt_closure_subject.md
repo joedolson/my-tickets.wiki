@@ -7,8 +7,8 @@ Filter the "ticket sales closed" email subject sent to administrators.
 add_filter(
    'mt_closure_subject',
     function(
-        {string} $subject,
-        {int} $event
+        string $subject,
+        int $event
     ) {
         // Your code here.
         return $subject;
@@ -20,12 +20,12 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$subject` Email subject line.
-- *`{int}`* `$event` Event Post ID.
+- *`string`* `$subject` Email subject line.
+- *`int`* `$event` Event Post ID.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 

@@ -7,9 +7,9 @@ Filter cart custom fields when generating the shopping cart.
 add_filter(
    'mt_cart_custom_fields',
     function(
-        {array} $fields,
-        {array} $cart,
-        {string} $gateway
+        array $fields,
+        array $cart,
+        string $gateway
     ) {
         // Your code here.
         return $fields;
@@ -21,9 +21,9 @@ add_filter(
 
 ## Parameters
 
-- *`{array}`* `$fields` Array of defined custom fields. Initialized as empty array.
-- *`{array}`* `$cart` Shopping cart contents.
-- *`{string}`* `$gateway` Gateway in use.
+- *`array`* `$fields` Array of defined custom fields. Initialized as empty array.
+- *`array`* `$cart` Shopping cart contents.
+- *`string`* `$gateway` Gateway in use.
 
 ## Files
 

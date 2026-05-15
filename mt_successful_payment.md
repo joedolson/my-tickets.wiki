@@ -7,10 +7,10 @@ Take action when a payment is completed successfully.
 add_action(
    'mt_successful_payment',
     function(
-        {int} $payment_id,
-        {string} $response,
-        {array} $data,
-        {array} $post
+        int $payment_id,
+        string $response,
+        array $data,
+        array $post
     ) {
         // Your code here.
     },
@@ -21,10 +21,10 @@ add_action(
 
 ## Parameters
 
-- *`{int}`* `$payment_id` Payment ID.
-- *`{string}`* `$response` Response confirmation from gateway.
-- *`{array}`* `$data` Data sent from gateway.
-- *`{array}`* `$post` Posted data from gateway.
+- *`int`* `$payment_id` Payment ID.
+- *`string`* `$response` Response confirmation from gateway.
+- *`array`* `$data` Data sent from gateway.
+- *`array`* `$post` Posted data from gateway.
 
 ## Files
 

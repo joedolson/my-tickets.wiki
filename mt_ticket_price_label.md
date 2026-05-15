@@ -7,9 +7,9 @@ Filter the displayed ticket price.
 add_filter(
    'mt_ticket_price_label',
     function(
-        {string} $price,
-        {string|float} $original_price,
-        {string|float} $ticket_handling
+        string $price,
+        string|float $original_price,
+        string|float $ticket_handling
     ) {
         // Your code here.
         return $price;
@@ -21,13 +21,13 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$price` Formatted price.
-- *`{string|float}`* `$original_price` Unformatted price.
-- *`{string|float}`* `$ticket_handling` Ticket handling charge amount.
+- *`string`* `$price` Formatted price.
+- *`string|float`* `$original_price` Unformatted price.
+- *`string|float`* `$ticket_handling` Ticket handling charge amount.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 

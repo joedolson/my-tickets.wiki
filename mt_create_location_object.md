@@ -8,7 +8,7 @@ add_filter(
    'mt_create_location_object',
     function(
         {false} $location,
-        {int} $location_id
+        int $location_id
     ) {
         // Your code here.
         return $location;
@@ -21,7 +21,7 @@ add_filter(
 ## Parameters
 
 - *`{false}`* `$location` Default location object.
-- *`{int}`* `$location_id` ID value saved in post meta _mc_event_location.
+- *`int`* `$location_id` ID value saved in post meta _mc_event_location.
 
 ## Returns
 

@@ -7,8 +7,8 @@ Filter the title used in the My Tickets shopping cart for an event.
 add_filter(
    'mt_link_title',
     function(
-        {string} $post_title,
-        {WP_Post} $event
+        string $post_title,
+        WP_Post $event
     ) {
         // Your code here.
         return $post_title;
@@ -20,12 +20,12 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$post_title` Event post title.
-- *`{WP_Post}`* `$event` Post object.
+- *`string`* `$post_title` Event post title.
+- *`WP_Post`* `$event` Post object.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 

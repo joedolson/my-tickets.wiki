@@ -7,8 +7,8 @@ PHP Date format string used for the date general admission tickets are valid unt
 add_filter(
    'mt_validity_date_format',
     function(
-        {string} $format,
-        {array} $event_data
+        string $format,
+        array $event_data
     ) {
         // Your code here.
         return $format;
@@ -20,12 +20,12 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$format` Default format from WordPress date_format option.
-- *`{array}`* `$event_data` Saved data about this event.
+- *`string`* `$format` Default format from WordPress date_format option.
+- *`array`* `$event_data` Saved data about this event.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 

@@ -7,8 +7,8 @@ Filter to set whether the 'add to cart' form should be visible when the engageme
 add_filter(
    'mt_show_form_when_soldout',
     function(
-        {bool} $show,
-        {int} $event_id
+        bool $show,
+        int $event_id
     ) {
         // Your code here.
         return $show;
@@ -20,12 +20,12 @@ add_filter(
 
 ## Parameters
 
-- *`{bool}`* `$show` Whether to show the form. Default false.
-- *`{int}`* `$event_id` Event ID for event displayed.
+- *`bool`* `$show` Whether to show the form. Default false.
+- *`int`* `$event_id` Event ID for event displayed.
 
 ## Returns
 
-`{bool}` 
+`bool` 
 
 ## Files
 

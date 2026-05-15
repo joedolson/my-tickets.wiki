@@ -7,8 +7,8 @@ Insert additional settings fields at top of global ticketing options.
 add_filter(
    'mt_ticketing_settings_fields',
     function(
-        {string} $fields,
-        {array} $options
+        string $fields,
+        array $options
     ) {
         // Your code here.
         return $fields;
@@ -20,12 +20,12 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$fields` HTML output of settings fields. Default empty.
-- *`{array}`* `$options` Array of option keys and values.
+- *`string`* `$fields` HTML output of settings fields. Default empty.
+- *`array`* `$options` Array of option keys and values.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 

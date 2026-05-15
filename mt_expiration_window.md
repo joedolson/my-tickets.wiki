@@ -6,7 +6,7 @@ Filter the length of time data is stored. (Shopping carts, unique IDs).
 ```php
 add_filter(
    'mt_expiration_window',
-    function( {int} $time ) {
+    function( int $time ) {
         // Your code here.
         return $time;
     }
@@ -15,11 +15,11 @@ add_filter(
 
 ## Parameters
 
-- *`{int}`* `$time` Number of seconds before data will expire. Default WEEK_IN_SECONDS.
+- *`int`* `$time` Number of seconds before data will expire. Default WEEK_IN_SECONDS.
 
 ## Returns
 
-`{int}` 
+`int` 
 
 ## Files
 

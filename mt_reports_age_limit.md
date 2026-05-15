@@ -6,7 +6,7 @@ Filter the event age limit applied for showing events in the reports dropdown.
 ```php
 add_filter(
    'mt_reports_age_limit',
-    function( {int} $timestamp ) {
+    function( int $timestamp ) {
         // Your code here.
         return $timestamp;
     }
@@ -15,11 +15,11 @@ add_filter(
 
 ## Parameters
 
-- *`{int}`* `$timestamp` The current time minus 2 years.
+- *`int`* `$timestamp` The current time minus 2 years.
 
 ## Returns
 
-`{int}` 
+`int` 
 
 ## Files
 

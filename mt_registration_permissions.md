@@ -6,7 +6,7 @@ Set capability required to manage My Tickets settings. Default `manage_options`.
 ```php
 add_filter(
    'mt_registration_permissions',
-    function( {string} $permission ) {
+    function( string $permission ) {
         // Your code here.
         return $permission;
     }
@@ -15,11 +15,11 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$permission` WordPress capability string.
+- *`string`* `$permission` WordPress capability string.
 
 ## Returns
 
-`{string}` WordPress capability string.
+`string` WordPress capability string.
 
 ## Files
 

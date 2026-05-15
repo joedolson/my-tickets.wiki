@@ -7,9 +7,9 @@ Filter the "ticket sales closed" email body sent to administrators.
 add_filter(
    'mt_closure_body',
     function(
-        {string} $body,
-        {int} $event,
-        string {string}
+        string $body,
+        int $event,
+        string string
     ) {
         // Your code here.
         return $body;
@@ -21,13 +21,13 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$body` Email body text.
-- *`{int}`* `$event` Event Post ID.
-- *`string`* `{string}` $type Message type. 'has-sales' or 'no-sales'. Other variable names: `$no_sales`, `$has_sales`
+- *`string`* `$body` Email body text.
+- *`int`* `$event` Event Post ID.
+- *`string`* `string` $type Message type. 'has-sales' or 'no-sales'. Other variable names: `$no_sales`, `$has_sales`
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 

@@ -7,9 +7,9 @@ Filter the string describing the number of tickets remaining as a fraction.
 add_filter(
    'mt_tickets_remaining_discrete_text',
     function(
-        {string} $default_text,
-        {int} $remaining,
-        {int} $tickets
+        string $default_text,
+        int $remaining,
+        int $tickets
     ) {
         // Your code here.
         return $default_text;
@@ -21,17 +21,17 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$default_text` Original available tickets text.
-- *`{int}`* `$remaining` Number of tickets remaining.
-- *`{int}`* `$tickets` Number of tickets available.
+- *`string`* `$default_text` Original available tickets text.
+- *`int`* `$remaining` Number of tickets remaining.
+- *`int`* `$tickets` Number of tickets available.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 
-- [src/mt-add-to-cart.php:722](https://github.com/joedolson/my-tickets/blob/master/src/mt-add-to-cart.php#L722)
+- [src/mt-add-to-cart.php:720](https://github.com/joedolson/my-tickets/blob/master/src/mt-add-to-cart.php#L720)
 ```php
 apply_filters(
 					'mt_tickets_remaining_discrete_text',

@@ -7,10 +7,10 @@ Filter the hcard output in My Tickets.
 add_filter(
    'mt_hcard',
     function(
-        {string} $html,
-        {int} $location_id,
-        {object} $ticket,
-        {int} $event_id
+        string $html,
+        int $location_id,
+        object $ticket,
+        int $event_id
     ) {
         // Your code here.
         return $html;
@@ -22,14 +22,14 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$html` HTML output of an hCard.
-- *`{int}`* `$location_id` Location ID.
-- *`{object}`* `$ticket` Ticket object.
-- *`{int}`* `$event_id` Event ID.
+- *`string`* `$html` HTML output of an hCard.
+- *`int`* `$location_id` Location ID.
+- *`object`* `$ticket` Ticket object.
+- *`int`* `$event_id` Event ID.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 

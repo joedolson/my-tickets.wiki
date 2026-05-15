@@ -6,7 +6,7 @@ Filter the time format used in add to cart and cart.
 ```php
 add_filter(
    'mt_cart_time_format',
-    function( {string} $time_format ) {
+    function( string $time_format ) {
         // Your code here.
         return $time_format;
     }
@@ -15,11 +15,11 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$time_format` Default from WordPress settings.
+- *`string`* `$time_format` Default from WordPress settings.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 

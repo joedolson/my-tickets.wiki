@@ -7,8 +7,8 @@ Filter submitted data after cart update.
 add_filter(
    'mt_add_to_cart_ajax_field_handler',
     function(
-        {array} $saved,
-        {array} $submit
+        array $saved,
+        array $submit
     ) {
         // Your code here.
         return $saved;
@@ -20,12 +20,12 @@ add_filter(
 
 ## Parameters
 
-- *`{array}`* `$saved` Array containing a `success` and `cart` element.
-- *`{array}`* `$submit` Array of data submitted from form.
+- *`array`* `$saved` Array containing a `success` and `cart` element.
+- *`array`* `$submit` Array of data submitted from form.
 
 ## Returns
 
-`{array}` 
+`array` 
 
 ## Files
 

@@ -7,9 +7,9 @@ Filter the column headers.
 add_filter(
    'mt_header_columns',
     function(
-        {array} $headers,
-        {string} $context,
-        {string} $type
+        array $headers,
+        string $context,
+        string $type
     ) {
         // Your code here.
         return $headers;
@@ -21,13 +21,13 @@ add_filter(
 
 ## Parameters
 
-- *`{array}`* `$headers` Headers with labels and callbacks.
-- *`{string}`* `$context` Purchases or tickets.
-- *`{string}`* `$type` Display type table or csv.
+- *`array`* `$headers` Headers with labels and callbacks.
+- *`string`* `$context` Purchases or tickets.
+- *`string`* `$type` Display type table or csv.
 
 ## Returns
 
-`{array}` 
+`array` 
 
 ## Files
 

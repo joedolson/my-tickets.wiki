@@ -7,10 +7,10 @@ Filter money formatting.
 add_filter(
    'mt_money_format',
     function(
-        {string} $output,
+        string $output,
         {float} $price,
-        {string} $space,
-        {string} $symbol
+        string $space,
+        string $symbol
     ) {
         // Your code here.
         return $output;
@@ -22,10 +22,10 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$output` Money amount formatted as string.
+- *`string`* `$output` Money amount formatted as string.
 - *`{float}`* `$price` Original value.
-- *`{string}`* `$space` Space character in use.
-- *`{string}`* `$symbol` Currency symbol.
+- *`string`* `$space` Space character in use.
+- *`string`* `$symbol` Currency symbol.
 
 ## Files
 

@@ -7,8 +7,8 @@ Filter the "ticket sales sold out" email body sent to administrators.
 add_filter(
    'mt_soldout_body',
     function(
-        {string} $body,
-        {int} $event
+        string $body,
+        int $event
     ) {
         // Your code here.
         return $body;
@@ -20,12 +20,12 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$body` Email body text.
-- *`{int}`* `$event` Event Post ID.
+- *`string`* `$body` Email body text.
+- *`int`* `$event` Event Post ID.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 

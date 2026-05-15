@@ -7,8 +7,8 @@ Filter the My Tickets datepicker output.
 add_filter(
    'mt_datepicker_html',
     function(
-        {string} $output,
-        {array} $args
+        string $output,
+        array $args
     ) {
         // Your code here.
         return $output;
@@ -20,12 +20,12 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$output` Default datepicker output.
-- *`{array}`* `$args` Datepicker setup arguments.
+- *`string`* `$output` Default datepicker output.
+- *`array`* `$args` Datepicker setup arguments.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 

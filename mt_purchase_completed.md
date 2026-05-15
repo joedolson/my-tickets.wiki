@@ -7,9 +7,9 @@ Purchase is now completed.
 add_action(
    'mt_purchase_completed',
     function(
-        {int} $post_id,
-        {string} $link,
-        {array} $purchase
+        int $post_id,
+        string $link,
+        array $purchase
     ) {
         // Your code here.
     },
@@ -20,9 +20,9 @@ add_action(
 
 ## Parameters
 
-- *`{int}`* `$post_id` Payment ID.
-- *`{string}`* `$link` Receipt link.
-- *`{array}`* `$purchase` Array of purchase information.
+- *`int`* `$post_id` Payment ID.
+- *`string`* `$link` Receipt link.
+- *`array`* `$purchase` Array of purchase information.
 
 ## Files
 

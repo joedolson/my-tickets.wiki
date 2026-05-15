@@ -7,10 +7,10 @@ Apply custom formatting on a custom field value in reports.
 add_filter(
    'mt_format_report_field',
     function(
-        {string} $cstring,
-        {string|array} $meta,
-        {int} $post_id,
-        {string} $name
+        string $cstring,
+        string|array $meta,
+        int $post_id,
+        string $name
     ) {
         // Your code here.
         return $cstring;
@@ -22,14 +22,14 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$cstring` Custom value as a string.
-- *`{string|array}`* `$meta` Stored meta value.
-- *`{int}`* `$post_id` Post ID.
-- *`{string}`* `$name` Name of custom field.
+- *`string`* `$cstring` Custom value as a string.
+- *`string|array`* `$meta` Stored meta value.
+- *`int`* `$post_id` Post ID.
+- *`string`* `$name` Name of custom field.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 

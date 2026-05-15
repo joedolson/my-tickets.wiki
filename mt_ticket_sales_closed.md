@@ -7,9 +7,9 @@ Executed an action when ticket sales are transitioned from open to closed.
 add_action(
    'mt_ticket_sales_closed',
     function(
-        {int} $event,
-        {array} $options,
-        string {string}
+        int $event,
+        array $options,
+        string string
     ) {
         // Your code here.
     },
@@ -20,9 +20,9 @@ add_action(
 
 ## Parameters
 
-- *`{int}`* `$event` Event ID.
-- *`{array}`* `$options` Registration options array for this event.
-- *`string`* `{string}` $closed The string 'closed'. Other variable names: `$closed`
+- *`int`* `$event` Event ID.
+- *`array`* `$options` Registration options array for this event.
+- *`string`* `string` $closed The string 'closed'. Other variable names: `$closed`
 
 ## Files
 

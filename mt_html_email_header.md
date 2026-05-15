@@ -7,8 +7,8 @@ Filter the header used for HTML email messages.
 add_filter(
    'mt_html_email_header',
     function(
-        {string} $header,
-        {array} $data
+        string $header,
+        array $data
     ) {
         // Your code here.
         return $header;
@@ -20,12 +20,12 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$header` HTML header content.
-- *`{array}`* `$data` Email data array.
+- *`string`* `$header` HTML header content.
+- *`array`* `$data` Email data array.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 

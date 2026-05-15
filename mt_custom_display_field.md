@@ -7,9 +7,9 @@ Customize the display of a custom field.
 add_filter(
    'mt_custom_display_field',
     function(
-        {string} $output_html.,
+        string $output_html.,
         {mixed} $data,
-        {string} $name
+        string $name
     ) {
         // Your code here.
         return $output_html.;
@@ -21,13 +21,13 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$output_html.` Default empty string.
+- *`string`* `$output_html.` Default empty string.
 - *`{mixed}`* `$data` Saved data from post meta.
-- *`{string}`* `$name` Field name array key.
+- *`string`* `$name` Field name array key.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 

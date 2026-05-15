@@ -7,9 +7,9 @@ Action run when payment is saved.
 add_action(
    'mt_save_payment_fields',
     function(
-        {int} $payment_id,
-        {array} $post,
-        {array} $purchased
+        int $payment_id,
+        array $post,
+        array $purchased
     ) {
         // Your code here.
     },
@@ -20,9 +20,9 @@ add_action(
 
 ## Parameters
 
-- *`{int}`* `$payment_id` Payment post ID.
-- *`{array}`* `$post` Array of data passed to function.
-- *`{array}`* `$purchased` Array of ticket purchase data from cart.
+- *`int`* `$payment_id` Payment post ID.
+- *`array`* `$post` Array of data passed to function.
+- *`array`* `$purchased` Array of ticket purchase data from cart.
 
 ## Files
 

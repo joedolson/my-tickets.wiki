@@ -7,8 +7,8 @@ Add payment settings fields.
 add_filter(
    'mt_payment_settings_fields',
     function(
-        {string} $fields,
-        {array} $options
+        string $fields,
+        array $options
     ) {
         // Your code here.
         return $fields;
@@ -20,12 +20,12 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$fields` HTML output of fields.
-- *`{array}`* `$options` Saved settings data.
+- *`string`* `$fields` HTML output of fields.
+- *`array`* `$options` Saved settings data.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 

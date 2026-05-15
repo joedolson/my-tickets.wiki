@@ -6,16 +6,16 @@ Cart is empty text.
 ```php
 add_filter(
    'mt_cart_is_empty_text',
-    function( string Text ) {
+    function( string $text ) {
         // Your code here.
-        return Text;
+        return $text;
     }
 );
 ```
 
 ## Parameters
 
-- *`string`* `Text` indicating cart is empty. Default `<p class="cart-empty">Your cart is currently empty.</p>`.
+- *`string`* `$text` Text indicating cart is empty. Default `<p class="cart-empty">Your cart is currently empty.</p>`.
 
 ## Files
 

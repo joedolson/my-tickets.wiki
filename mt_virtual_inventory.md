@@ -7,9 +7,9 @@ Filter the virtual inventory array.
 add_filter(
    'mt_virtual_inventory',
     function(
-        {array} $virtual_inventory,
-        {int} $event_id,
-        {array} $registration
+        array $virtual_inventory,
+        int $event_id,
+        array $registration
     ) {
         // Your code here.
         return $virtual_inventory;
@@ -21,13 +21,13 @@ add_filter(
 
 ## Parameters
 
-- *`{array}`* `$virtual_inventory` Contents of the virtual inventory.
-- *`{int}`* `$event_id` Current Event ID.
-- *`{array}`* `$registration` Event registration configuration.
+- *`array`* `$virtual_inventory` Contents of the virtual inventory.
+- *`int`* `$event_id` Current Event ID.
+- *`array`* `$registration` Event registration configuration.
 
 ## Returns
 
-`{array}` 
+`array` 
 
 ## Files
 

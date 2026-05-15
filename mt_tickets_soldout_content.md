@@ -7,9 +7,9 @@ Append additional content to the tickets sold out notification.
 add_filter(
    'mt_tickets_soldout_content',
     function(
-        {string} $output,
-        {int} $event_id,
-        {array} $registration
+        string $output,
+        int $event_id,
+        array $registration
     ) {
         // Your code here.
         return $output;
@@ -21,13 +21,13 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$output` HTML output; default empty string.
-- *`{int}`* `$event_id`
-- *`{array}`* `$registration` Registration data for event.
+- *`string`* `$output` HTML output; default empty string.
+- *`int`* `$event_id`
+- *`array`* `$registration` Registration data for event.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 

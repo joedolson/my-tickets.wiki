@@ -6,20 +6,20 @@ Set default report start date for initial view on reports by time.
 ```php
 add_filter(
    'mt_default_report_start_date',
-    function( string {string} ) {
+    function( string string ) {
         // Your code here.
-        return {string};
+        return string;
     }
 );
 ```
 
 ## Parameters
 
-- *`string`* `{string}` $modifier A date modifier string; default '-1 week'. Other variable names: `$_1_week`
+- *`string`* `string` $modifier A date modifier string; default '-1 week'. Other variable names: `$_1_week`
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 

@@ -7,8 +7,8 @@ Action immediately after new payment post is created.
 add_action(
    'mt_after_insert_payment',
     function(
-        {int} $payment_id,
-        {array} $post
+        int $payment_id,
+        array $post
     ) {
         // Your code here.
     },
@@ -19,8 +19,8 @@ add_action(
 
 ## Parameters
 
-- *`{int}`* `$payment_id` Payment post ID.
-- *`{array}`* `$post` Array of data passed to function.
+- *`int`* `$payment_id` Payment post ID.
+- *`array`* `$post` Array of data passed to function.
 
 ## Files
 

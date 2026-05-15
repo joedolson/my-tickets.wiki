@@ -7,8 +7,8 @@ Filter the link to a ticketed event.
 add_filter(
    'mt_get_event_link',
     function(
-        {string} $url,
-        {int} $event_id
+        string $url,
+        int $event_id
     ) {
         // Your code here.
         return $url;
@@ -20,12 +20,12 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$url` Event permalink.
-- *`{int}`* `$event_id` Event Post ID.
+- *`string`* `$url` Event permalink.
+- *`int`* `$event_id` Event Post ID.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 

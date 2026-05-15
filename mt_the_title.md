@@ -7,8 +7,8 @@ Filter the event title shown in the My Tickets reports dropdown.
 add_filter(
    'mt_the_title',
     function(
-        {string} $post_title,
-        {WP_Post} $post
+        string $post_title,
+        WP_Post $post
     ) {
         // Your code here.
         return $post_title;
@@ -20,12 +20,12 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$post_title` The Post Title.
-- *`{WP_Post}`* `$post` Post object.
+- *`string`* `$post_title` The Post Title.
+- *`WP_Post`* `$post` Post object.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 

@@ -7,9 +7,9 @@ Filter event registration options for an event before saving.
 add_filter(
    'mt_registration_options',
     function(
-        {array} $registration_options,
-        {array} $post,
-        {object} $data
+        array $registration_options,
+        array $post,
+        object $data
     ) {
         // Your code here.
         return $registration_options;
@@ -21,13 +21,13 @@ add_filter(
 
 ## Parameters
 
-- *`{array}`* `$registration_options` Saved options for this event.
-- *`{array}`* `$post` POST data passed to function.
-- *`{object}`* `$data` Event object.
+- *`array`* `$registration_options` Saved options for this event.
+- *`array`* `$post` POST data passed to function.
+- *`object`* `$data` Event object.
 
 ## Returns
 
-`{array}` 
+`array` 
 
 ## Files
 

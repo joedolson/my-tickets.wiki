@@ -6,7 +6,7 @@ Filter the available choices for how long general admissions tickets are valid.
 ```php
 add_filter(
    'mt_validity_options',
-    function( {array} $validity ) {
+    function( array $validity ) {
         // Your code here.
         return $validity;
     }
@@ -15,11 +15,11 @@ add_filter(
 
 ## Parameters
 
-- *`{array}`* `$validity` Associative array of validity options.
+- *`array`* `$validity` Associative array of validity options.
 
 ## Returns
 
-`{array}` 
+`array` 
 
 ## Files
 

@@ -6,7 +6,7 @@ Filter array of available currencies. Currencies available vary depending on pay
 ```php
 add_filter(
    'mt_currencies',
-    function( {array} $currencies ) {
+    function( array $currencies ) {
         // Your code here.
         return $currencies;
     }
@@ -15,11 +15,11 @@ add_filter(
 
 ## Parameters
 
-- *`{array}`* `$currencies` Array of currencies available.
+- *`array`* `$currencies` Array of currencies available.
 
 ## Returns
 
-`{array}` 
+`array` 
 
 ## Files
 

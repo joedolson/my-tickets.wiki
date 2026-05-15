@@ -7,7 +7,7 @@ Filter the recipient of admin closure and sold out email notifications.
 add_filter(
    'mt_modify_email_body',
     function(
-        {string} $email,
+        string $email,
         {id} $event = null
     ) {
         // Your code here.
@@ -18,7 +18,7 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$email` Email address of recipient.
+- *`string`* `$email` Email address of recipient.
 - *`{id}`* `$event` Event Post ID.
 
 ## Files

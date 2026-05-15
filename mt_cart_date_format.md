@@ -6,7 +6,7 @@ Filter the date format used in add to cart and cart.
 ```php
 add_filter(
    'mt_cart_date_format',
-    function( {string} $date_format ) {
+    function( string $date_format ) {
         // Your code here.
         return $date_format;
     }
@@ -15,11 +15,11 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$date_format` Default from WordPress settings.
+- *`string`* `$date_format` Default from WordPress settings.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 

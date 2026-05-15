@@ -6,7 +6,7 @@ Force add to cart redirect. Return 1 to override plugin settings and redirect to
 ```php
 add_filter(
    'mt_redirect',
-    function( {string} $redirect ) {
+    function( string $redirect ) {
         // Your code here.
         return $redirect;
     }
@@ -15,11 +15,11 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$redirect` Boolean value as string: 1 or 0.
+- *`string`* `$redirect` Boolean value as string: 1 or 0.
 
 ## Returns
 
-`{string}` Boolean value as string: 1 or 0.
+`string` Boolean value as string: 1 or 0.
 
 ## Files
 

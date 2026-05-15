@@ -7,8 +7,8 @@ Filter visible fields added to My Tickets add to cart form. Inserted between sta
 add_filter(
    'mt_add_to_cart_fields',
     function(
-        {string} $fields,
-        {int} $event_id
+        string $fields,
+        int $event_id
     ) {
         // Your code here.
         return $fields;
@@ -20,12 +20,12 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$fields` HTML output. Default empty.
-- *`{int}`* `$event_id` Event ID.
+- *`string`* `$fields` HTML output. Default empty.
+- *`int`* `$event_id` Event ID.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 

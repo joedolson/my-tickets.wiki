@@ -7,9 +7,9 @@ Set an array of default event IDs to show in the [tickets] shortcode. Only runs 
 add_filter(
    'mt_default_ticketed_events',
     function(
-        {array} $events,
-        {array} $atts,
-        {string} $content
+        array $events,
+        array $atts,
+        string $content
     ) {
         // Your code here.
         return $events;
@@ -21,13 +21,13 @@ add_filter(
 
 ## Parameters
 
-- *`{array}`* `$events` Array of event IDs.
-- *`{array}`* `$atts` Shortcode attributes.
-- *`{string}`* `$content` Shortcode contents.
+- *`array`* `$events` Array of event IDs.
+- *`array`* `$atts` Shortcode attributes.
+- *`string`* `$content` Shortcode contents.
 
 ## Returns
 
-`{array}` 
+`array` 
 
 ## Files
 

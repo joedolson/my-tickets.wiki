@@ -7,8 +7,8 @@ Hook to add custom fields.
 add_filter(
    'mt_custom_fields',
     function(
-        {array} $fields,
-        {string} $context
+        array $fields,
+        string $context
     ) {
         // Your code here.
         return $fields;
@@ -20,12 +20,12 @@ add_filter(
 
 ## Parameters
 
-- *`{array}`* `$fields` Array of custom fields. Default empty.
-- *`{string}`* `$context` Where is this function being called. Input, cart, ticket, receipt, etc.
+- *`array`* `$fields` Array of custom fields. Default empty.
+- *`string`* `$context` Where is this function being called. Input, cart, ticket, receipt, etc.
 
 ## Returns
 
-`{array}` 
+`array` 
 
 ## Files
 

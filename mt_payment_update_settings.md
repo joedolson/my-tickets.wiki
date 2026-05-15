@@ -7,8 +7,8 @@ Filter message appended to settings updated notification.
 add_filter(
    'mt_payment_update_settings',
     function(
-        {string} $messages,
-        {array} $post
+        string $messages,
+        array $post
     ) {
         // Your code here.
         return $messages;
@@ -20,12 +20,12 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$messages` HTML output of messages.
-- *`{array}`* `$post` POST data.
+- *`string`* `$messages` HTML output of messages.
+- *`array`* `$post` POST data.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 

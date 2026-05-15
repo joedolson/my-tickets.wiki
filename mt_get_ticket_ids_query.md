@@ -6,7 +6,7 @@ Customize arguments for events to show with the [tickets] shortcode.
 ```php
 add_filter(
    'mt_get_ticket_ids_query',
-    function( {array} $args ) {
+    function( array $args ) {
         // Your code here.
         return $args;
     }
@@ -15,11 +15,11 @@ add_filter(
 
 ## Parameters
 
-- *`{array}`* `$args` An array of arguments passed to WP_Query.
+- *`array`* `$args` An array of arguments passed to WP_Query.
 
 ## Returns
 
-`{array}` 
+`array` 
 
 ## Files
 

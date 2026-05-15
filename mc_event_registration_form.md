@@ -7,11 +7,11 @@ Filter generated form for event creation inside My Calendar.
 add_filter(
    'mc_event_registration_form',
     function(
-        {string} $form,
-        {bool} $has_data,
-        {object} $data,
-        {string} $context,
-        {string} $original_form
+        string $form,
+        bool $has_data,
+        object $data,
+        string $context,
+        string $original_form
     ) {
         // Your code here.
         return $form;
@@ -23,15 +23,15 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$form` Form HTML.
-- *`{bool}`* `$has_data` Whether this form has data.
-- *`{object}`* `$data` Event object.
-- *`{string}`* `$context` Public or admin view.
-- *`{string}`* `$original_form` Form output before filter modifications.
+- *`string`* `$form` Form HTML.
+- *`bool`* `$has_data` Whether this form has data.
+- *`object`* `$data` Event object.
+- *`string`* `$context` Public or admin view.
+- *`string`* `$original_form` Form output before filter modifications.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 

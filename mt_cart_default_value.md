@@ -7,11 +7,11 @@ Filter the default ticket input value. Sets the default number of tickets to ord
 add_filter(
    'mt_cart_default_value',
     function(
-        string {int},
-        {string} $type
+        string int,
+        string $type
     ) {
         // Your code here.
-        return {int};
+        return int;
     },
     10,
     2
@@ -20,12 +20,12 @@ add_filter(
 
 ## Parameters
 
-- *`string`* `{int}` $value Default numeric value. Default '0'. Other variable names: `$0`
-- *`{string}`* `$type` Ticket type displayed.
+- *`string`* `int` $value Default numeric value. Default '0'. Other variable names: `$0`
+- *`string`* `$type` Ticket type displayed.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 

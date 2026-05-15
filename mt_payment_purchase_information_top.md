@@ -7,8 +7,8 @@ Append data at the top of the payment information sidebar.
 add_filter(
    'mt_payment_purchase_information_top',
     function(
-        {string} $top,
-        {int} $post_id
+        string $top,
+        int $post_id
     ) {
         // Your code here.
         return $top;
@@ -20,8 +20,8 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$top` HTML output. Default empty string.
-- *`{int}`* `$post_id` Current post/payment ID.
+- *`string`* `$top` HTML output. Default empty string.
+- *`int`* `$post_id` Current post/payment ID.
 
 ## Files
 

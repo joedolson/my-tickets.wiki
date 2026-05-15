@@ -7,9 +7,9 @@ Filter the boolean value that indicates whether a custom field should be shown o
 add_filter(
    'mt_apply_custom_field_rules',
     function(
-        {bool} $return,
-        {array} $field,
-        {int} $event_id
+        bool $return,
+        array $field,
+        int $event_id
     ) {
         // Your code here.
         return $return;
@@ -21,13 +21,13 @@ add_filter(
 
 ## Parameters
 
-- *`{bool}`* `$return` True to return this field.
-- *`{array}`* `$field` Array of custom field characteristics.
-- *`{int}`* `$event_id` Event being displayed.
+- *`bool`* `$return` True to return this field.
+- *`array`* `$field` Array of custom field characteristics.
+- *`int`* `$event_id` Event being displayed.
 
 ## Returns
 
-`{bool}` 
+`bool` 
 
 ## Files
 

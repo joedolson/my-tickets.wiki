@@ -7,12 +7,12 @@ Show custom fields associated with individual cart items.
 add_filter(
    'mt_show_in_cart_fields',
     function(
-        {string} $fields,
-        {int} $event_id,
-        {int|bool} $payment,
-        {string} $type,
-        {int} $count,
-        {string}
+        string $fields,
+        int $event_id,
+        int|bool $payment,
+        string $type,
+        int $count,
+        string
     ) {
         // Your code here.
         return $fields;
@@ -24,16 +24,16 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$fields` HTML output of displayed fields. Default empty.
-- *`{int}`* `$event_id` The event currently displayed.
-- *`{int|bool}`* `$payment` The payment ID if available.
-- *`{string}`* `$type` The current ticket type.
-- *`{int}`* `$count` Number of tickets purchased of this type. May change dynamically.
-- `{string}` $format Whether we're in the cart or confirmation view. Other variable names: `$format`
+- *`string`* `$fields` HTML output of displayed fields. Default empty.
+- *`int`* `$event_id` The event currently displayed.
+- *`int|bool`* `$payment` The payment ID if available.
+- *`string`* `$type` The current ticket type.
+- *`int`* `$count` Number of tickets purchased of this type. May change dynamically.
+- `string` $format Whether we're in the cart or confirmation view. Other variable names: `$format`
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 

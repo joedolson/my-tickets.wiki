@@ -7,11 +7,11 @@ Filter whether a ticket type that has closed will be shown for an event.
 add_filter(
    'mt_ticket_type_sales_closed',
     function(
-        {string},
-        {int} $event_id
+        string,
+        int $event_id
     ) {
         // Your code here.
-        return {string};
+        return string;
     },
     10,
     2
@@ -20,12 +20,12 @@ add_filter(
 
 ## Parameters
 
-- `{string}` $show_closed 'hide' or 'show'. Other variable names: `$show_closed`
-- *`{int}`* `$event_id` ID for currently displayed post.
+- `string` $show_closed 'hide' or 'show'. Other variable names: `$show_closed`
+- *`int`* `$event_id` ID for currently displayed post.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 

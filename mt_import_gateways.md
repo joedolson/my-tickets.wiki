@@ -6,20 +6,20 @@ Internal use only: register an additional payment gateway for My Tickets.
 ```php
 add_filter(
    'mt_import_gateways',
-    function( {array} ) {
+    function( array ) {
         // Your code here.
-        return {array};
+        return array;
     }
 );
 ```
 
 ## Parameters
 
-- `{array}` Associative array of strings identifying the gateway's loading file without the .php extension. Other variable names: `$mt_import_gateways`
+- `array` Associative array of strings identifying the gateway's loading file without the .php extension. Other variable names: `$mt_import_gateways`
 
 ## Returns
 
-`{array}` 
+`array` 
 
 ## Files
 

@@ -6,7 +6,7 @@ Filter number of events to show by default in the list of current events.
 ```php
 add_filter(
    'mt_get_events_count',
-    function( {int} $count ) {
+    function( int $count ) {
         // Your code here.
         return $count;
     }
@@ -15,11 +15,11 @@ add_filter(
 
 ## Parameters
 
-- *`{int}`* `$count` Number of events to show.
+- *`int`* `$count` Number of events to show.
 
 ## Returns
 
-`{int}` 
+`int` 
 
 ## Files
 

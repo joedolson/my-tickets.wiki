@@ -6,7 +6,7 @@ Filter maximum sale per event. Limits number of tickets that can be purchased at
 ```php
 add_filter(
    'mt_max_sale_per_event',
-    function( {bool} $max_limit ) {
+    function( bool|int $max_limit ) {
         // Your code here.
         return $max_limit;
     }
@@ -15,15 +15,11 @@ add_filter(
 
 ## Parameters
 
-- *`{bool}`* `$max_limit` Default false.
-
-## Returns
-
-`{bool|int}` Number of tickets that can be purchased at once or false.
+- *`bool|int`* `$max_limit` Default false. Return false or integer.
 
 ## Files
 
-- [src/mt-add-to-cart.php:660](https://github.com/joedolson/my-tickets/blob/master/src/mt-add-to-cart.php#L660)
+- [src/mt-add-to-cart.php:658](https://github.com/joedolson/my-tickets/blob/master/src/mt-add-to-cart.php#L658)
 ```php
 apply_filters( 'mt_max_sale_per_event', false )
 ```

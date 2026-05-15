@@ -7,12 +7,12 @@ Add additional labeling appended to ticket type information.
 add_filter(
    'mt_extra_label',
     function(
-        {string},
-        {int|object} $event,
-        {string} $type
+        string,
+        int|object $event,
+        string $type
     ) {
         // Your code here.
-        return {string};
+        return string;
     },
     10,
     3
@@ -21,13 +21,13 @@ add_filter(
 
 ## Parameters
 
-- `{string}` $extra_label Default empty string; 'Administrators only' for complimentary tickets. Other variable names: `$extra_label`
-- *`{int|object}`* `$event` Event post ID.
-- *`{string}`* `$type` Ticket type.
+- `string` $extra_label Default empty string; 'Administrators only' for complimentary tickets. Other variable names: `$extra_label`
+- *`int|object`* `$event` Event post ID.
+- *`string`* `$type` Ticket type.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 

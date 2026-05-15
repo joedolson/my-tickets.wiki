@@ -6,7 +6,7 @@ Filter the arguments used to select events shown in the reports dropdown.
 ```php
 add_filter(
    'mt_select_events_args',
-    function( {array} $args ) {
+    function( array $args ) {
         // Your code here.
         return $args;
     }
@@ -15,11 +15,11 @@ add_filter(
 
 ## Parameters
 
-- *`{array}`* `$args` WP_Query arguments.
+- *`array`* `$args` WP_Query arguments.
 
 ## Returns
 
-`{array}` 
+`array` 
 
 ## Files
 
