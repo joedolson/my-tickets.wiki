@@ -16,7 +16,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-settings.php:445](https://github.com/joedolson/my-tickets/blob/master/src/mt-settings.php#L445)
+- [src/mt-settings.php:453](https://github.com/joedolson/my-tickets/blob/master/src/mt-settings.php#L453)
 ```php
 apply_filters( 'mt_display_tags', $tags )
 ```
