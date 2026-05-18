@@ -31,12 +31,12 @@ add_filter(
 
 ## Files
 
-- [src/mt-notifications.php:926](https://github.com/joedolson/my-tickets/blob/master/src/mt-notifications.php#L926)
+- [src/mt-notifications.php:931](https://github.com/joedolson/my-tickets/blob/master/src/mt-notifications.php#L931)
 ```php
 apply_filters( 'mt_closure_body', sprintf( __( 'Online ticket sales for %1$s are now closed with no online sales.', 'my-tickets' ), $title ), $event, 'no-sales' )
 ```
 
-- [src/mt-notifications.php:939](https://github.com/joedolson/my-tickets/blob/master/src/mt-notifications.php#L939)
+- [src/mt-notifications.php:944](https://github.com/joedolson/my-tickets/blob/master/src/mt-notifications.php#L944)
 ```php
 apply_filters(
 				'mt_closure_body',

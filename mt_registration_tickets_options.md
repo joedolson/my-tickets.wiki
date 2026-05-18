@@ -36,7 +36,7 @@ apply_filters(
 								)
 ```
 
-- [src/mt-cpt.php:176](https://github.com/joedolson/my-tickets/blob/master/src/mt-cpt.php#L176)
+- [src/mt-cpt.php:177](https://github.com/joedolson/my-tickets/blob/master/src/mt-cpt.php#L177)
 ```php
 apply_filters(
 					'mt_registration_tickets_options',

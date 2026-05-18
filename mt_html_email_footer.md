@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-notifications.php:679](https://github.com/joedolson/my-tickets/blob/master/src/mt-notifications.php#L679)
+- [src/mt-notifications.php:684](https://github.com/joedolson/my-tickets/blob/master/src/mt-notifications.php#L684)
 ```php
 apply_filters( 'mt_html_email_footer', $footer, $data )
 ```

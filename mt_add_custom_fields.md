@@ -16,7 +16,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-cpt.php:248](https://github.com/joedolson/my-tickets/blob/master/src/mt-cpt.php#L248)
+- [src/mt-cpt.php:249](https://github.com/joedolson/my-tickets/blob/master/src/mt-cpt.php#L249)
 ```php
 apply_filters( 'mt_add_custom_fields', $mt_fields )
 ```

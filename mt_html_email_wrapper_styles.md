@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-notifications.php:696](https://github.com/joedolson/my-tickets/blob/master/src/mt-notifications.php#L696)
+- [src/mt-notifications.php:701](https://github.com/joedolson/my-tickets/blob/master/src/mt-notifications.php#L701)
 ```php
 apply_filters( 'mt_html_email_wrapper_styles', $styles )
 ```
