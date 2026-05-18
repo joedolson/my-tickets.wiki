@@ -28,7 +28,7 @@ add_action(
 
 ## Files
 
-- [src/mt-payment.php:77](https://github.com/joedolson/my-tickets/blob/master/src/mt-payment.php#L77)
+- [src/mt-payment.php:81](https://github.com/joedolson/my-tickets/blob/master/src/mt-payment.php#L81)
 ```php
 do_action( 'mt_successful_payment', $payment_id, $response, $data, $post )
 ```
