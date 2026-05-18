@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [src/my-tickets.php:1117](https://github.com/joedolson/my-tickets/blob/master/src/my-tickets.php#L1117)
+- [src/my-tickets.php:1119](https://github.com/joedolson/my-tickets/blob/master/src/my-tickets.php#L1119)
 ```php
 apply_filters( 'mt_money_format', $output, $price, $space, $symbol )
 ```

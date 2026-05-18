@@ -11,7 +11,7 @@ add_action(
 
 ## Files
 
-- [src/my-tickets.php:948](https://github.com/joedolson/my-tickets/blob/master/src/my-tickets.php#L948)
+- [src/my-tickets.php:950](https://github.com/joedolson/my-tickets/blob/master/src/my-tickets.php#L950)
 ```php
 do_action( 'mt_receive_ipn' )
 ```

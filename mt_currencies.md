@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-payment-settings.php:397](https://github.com/joedolson/my-tickets/blob/master/src/mt-payment-settings.php#L397)
+- [src/mt-payment-settings.php:283](https://github.com/joedolson/my-tickets/blob/master/src/mt-payment-settings.php#L283)
 ```php
 apply_filters(
 		'mt_currencies',

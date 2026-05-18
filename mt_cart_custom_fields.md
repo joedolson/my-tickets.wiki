@@ -27,7 +27,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-settings.php:438](https://github.com/joedolson/my-tickets/blob/master/src/mt-settings.php#L438)
+- [src/mt-settings.php:440](https://github.com/joedolson/my-tickets/blob/master/src/mt-settings.php#L440)
 ```php
 apply_filters( 'mt_cart_custom_fields', array(), array(), 'tags' )
 ```

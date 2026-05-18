@@ -133,6 +133,11 @@
 - [`mt_custom_ticket_format_output`](mt_custom_ticket_format_output)
 - [`mt_field_parameters`](mt_field_parameters) Modify a custom field's characteristics prior to rendering.
 
+## mt-gateway-settings.php
+
+- [`mt_gateway_settings`](mt_gateway_settings) Filter My Tickets gateway settings before saving.
+- [`mt_gateway_update_settings`](mt_gateway_update_settings) Filter message appended to gateway settings updated notification.
+
 ## mt-notifications.php
 
 - [`mt_apply_total_discount`](mt_apply_total_discount)

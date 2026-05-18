@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-payment-settings.php:81](https://github.com/joedolson/my-tickets/blob/master/src/mt-payment-settings.php#L81)
+- [src/mt-payment-settings.php:67](https://github.com/joedolson/my-tickets/blob/master/src/mt-payment-settings.php#L67)
 ```php
 apply_filters( 'mt_payment_settings', $settings, $post )
 ```
