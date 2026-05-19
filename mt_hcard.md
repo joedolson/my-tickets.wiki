@@ -33,7 +33,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-templating.php:915](https://github.com/joedolson/my-tickets/blob/master/src/mt-templating.php#L915)
+- [src/mt-templating.php:925](https://github.com/joedolson/my-tickets/blob/master/src/mt-templating.php#L925)
 ```php
 apply_filters( 'mt_hcard', $html, $location_id, $ticket, $event_id )
 ```

@@ -226,6 +226,7 @@
 - [`mt_create_location_object`](mt_create_location_object) Filter location objects saved with events. Expects a My Calendar structured location object.
 - [`mt_hcard`](mt_hcard) Filter the hcard output in My Tickets.
 - [`mt_qrcode_options`](mt_qrcode_options) Filter QRCode configuration options passed to QROptions. See https://github.com/chillerlan/php-qrcode/wiki/Advanced-usage.
+- [`mt_show_total`](mt_show_total) Update total paid shown on receipt.
 - [`mt_the_title`](mt_the_title) Filter the event title shown in the My Tickets reports dropdown.
 - [`mt_ticket_type`](mt_ticket_type) Filter the ticket type label shown on tickets.
 - [`mt_ticket_validity_expiration_date`](mt_ticket_validity_expiration_date)

@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-templating.php:710](https://github.com/joedolson/my-tickets/blob/master/src/mt-templating.php#L710)
+- [src/mt-templating.php:720](https://github.com/joedolson/my-tickets/blob/master/src/mt-templating.php#L720)
 ```php
 apply_filters( 'mt_ticket_type', $label, $type )
 ```
