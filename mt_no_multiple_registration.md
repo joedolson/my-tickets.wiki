@@ -16,7 +16,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-cart.php:1100](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L1100)
+- [src/mt-cart.php:1144](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L1144)
 ```php
 apply_filters( 'mt_no_multiple_registration', '' )
 ```

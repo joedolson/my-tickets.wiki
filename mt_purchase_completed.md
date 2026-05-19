@@ -26,7 +26,7 @@ add_action(
 
 ## Files
 
-- [src/mt-cart.php:894](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L894)
+- [src/mt-cart.php:938](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L938)
 ```php
 do_action( 'mt_purchase_completed', $post_id, $link, $purchase )
 ```

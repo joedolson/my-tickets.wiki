@@ -16,7 +16,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-cart.php:1031](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L1031)
+- [src/mt-cart.php:1075](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L1075)
 ```php
 apply_filters( 'mt_cart_datetime', get_option( 'date_format' ) . ' @ ' . get_option( 'time_format' ) )
 ```

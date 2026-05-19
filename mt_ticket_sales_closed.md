@@ -26,7 +26,7 @@ add_action(
 
 ## Files
 
-- [src/mt-cart.php:1313](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L1313)
+- [src/mt-cart.php:1378](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L1378)
 ```php
 do_action( 'mt_ticket_sales_closed', $event, $options, 'closed' )
 ```

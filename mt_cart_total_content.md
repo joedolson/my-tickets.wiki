@@ -27,7 +27,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-cart.php:830](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L830)
+- [src/mt-cart.php:874](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L874)
 ```php
 apply_filters( 'mt_cart_total_content', '', $current_gate, $cart )
 ```

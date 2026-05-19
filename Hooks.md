@@ -76,6 +76,7 @@
 
 ## mt-cart.php
 
+- [`mt_cart_custom_confirmations`](mt_cart_custom_confirmations) Filter cart custom field confirmations when generating the payment confirmation screen.
 - [`mt_cart_datetime`](mt_cart_datetime)
 - [`mt_cart_handling_text`](mt_cart_handling_text)
 - [`mt_cart_hidden_fields`](mt_cart_hidden_fields)
@@ -102,6 +103,7 @@
 - [`mt_payment_form_args`](mt_payment_form_args)
 - [`mt_purchase_completed`](mt_purchase_completed) Purchase is now completed.
 - [`mt_register_html`](mt_register_html)
+- [`mt_render_confirm`](mt_render_confirm)
 - [`mt_render_field`](mt_render_field)
 - [`mt_render_ticket_type_message`](mt_render_ticket_type_message)
 - [`mt_response_messages`](mt_response_messages) Filter the message displayed to customers after handling a purchase. Output should be text only.

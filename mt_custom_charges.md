@@ -29,7 +29,7 @@ add_filter(
 apply_filters( 'mt_custom_charges', 0, $cart, 'offline' )
 ```
 
-- [src/mt-cart.php:1204](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L1204)
+- [src/mt-cart.php:1248](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L1248)
 ```php
 apply_filters( 'mt_custom_charges', 0, $cart, $mt_gateway )
 ```

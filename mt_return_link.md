@@ -16,7 +16,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-cart.php:1191](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L1191)
+- [src/mt-cart.php:1235](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L1235)
 ```php
 apply_filters( 'mt_return_link', "<p class='return-to-cart'>" . sprintf( __( '<a href="%s">Return to cart</a>', 'my-tickets' ), $return_url ) . '</p>' )
 ```

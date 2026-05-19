@@ -11,12 +11,12 @@ add_action(
 
 ## Files
 
-- [src/mt-cart.php:843](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L843)
+- [src/mt-cart.php:887](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L887)
 ```php
 do_action( 'mt_cart_is_empty' )
 ```
 
-- [src/mt-cart.php:1229](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L1229)
+- [src/mt-cart.php:1294](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L1294)
 ```php
 do_action( 'mt_cart_is_empty' )
 ```

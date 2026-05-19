@@ -24,7 +24,7 @@ add_filter(
 apply_filters( 'mt_max_sale_per_event', false )
 ```
 
-- [src/mt-cart.php:1049](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L1049)
+- [src/mt-cart.php:1093](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L1093)
 ```php
 apply_filters( 'mt_max_sale_per_event', false )
 ```

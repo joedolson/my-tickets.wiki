@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-cart.php:1008](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L1008)
+- [src/mt-cart.php:1052](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L1052)
 ```php
 apply_filters( 'mt_link_title', $event->post_title, $event )
 ```

@@ -16,7 +16,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-cart.php:720](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L720)
+- [src/mt-cart.php:764](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L764)
 ```php
 apply_filters( 'mt_home_breadcrumb_url', home_url() )
 ```

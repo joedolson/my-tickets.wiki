@@ -5,13 +5,14 @@ add_filter(
    'mt_filter_custom_field_output',
     function(
         $custom_fields,
-        $cart
+        $cart,
+        $context
     ) {
         // Your code here.
         return $custom_fields;
     },
     10,
-    2
+    3
 );
 ```
 
@@ -19,12 +20,13 @@ add_filter(
 
 - `$custom_fields`
 - `$cart`
+- `$context`
 
 ## Files
 
-- [src/mt-cart.php:152](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L152)
+- [src/mt-cart.php:153](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L153)
 ```php
-apply_filters( 'mt_filter_custom_field_output', $custom_fields, $cart )
+apply_filters( 'mt_filter_custom_field_output', $custom_fields, $cart, $context )
 ```
 
 

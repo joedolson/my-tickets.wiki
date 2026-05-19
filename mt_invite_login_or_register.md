@@ -16,7 +16,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-cart.php:194](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L194)
+- [src/mt-cart.php:195](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L195)
 ```php
 apply_filters( 'mt_invite_login_or_register', "<div class='mt-invite-login-or-register'>$text</div>" )
 ```
