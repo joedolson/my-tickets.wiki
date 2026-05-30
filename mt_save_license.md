@@ -1,14 +1,17 @@
+
+Return messages when saving licenses for premium add-ons.
+
 ## Auto-generated Example
 
 ```php
 add_filter(
    'mt_save_license',
     function(
-        string $value,
-        $_POST
+        string $response,
+        array $post
     ) {
         // Your code here.
-        return $value;
+        return $response;
     },
     10,
     2
@@ -17,12 +20,12 @@ add_filter(
 
 ## Parameters
 
-- *`string`* `$value`
-- `$_POST`
+- *`string`* `$response` Empty string by default.
+- *`array`* `$post` $_POST data, unsanitized.
 
 ## Files
 
-- [src/mt-settings.php:522](https://github.com/joedolson/my-tickets/blob/master/src/mt-settings.php#L522)
+- [src/mt-settings.php:530](https://github.com/joedolson/my-tickets/blob/master/src/mt-settings.php#L530)
 ```php
 apply_filters( 'mt_save_license', '', $_POST )
 ```

@@ -213,7 +213,7 @@
 - [`mt_datepicker_html`](mt_datepicker_html) Filter the My Tickets datepicker output.
 - [`mt_display_tags`](mt_display_tags)
 - [`mt_license_fields`](mt_license_fields)
-- [`mt_save_license`](mt_save_license)
+- [`mt_save_license`](mt_save_license) Return messages when saving licenses for premium add-ons.
 - [`mt_settings_fields`](mt_settings_fields)
 - [`mt_update_settings`](mt_update_settings)
 
