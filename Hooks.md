@@ -34,7 +34,6 @@
 - [`mt_extra_label`](mt_extra_label) Add additional labeling appended to ticket type information.
 - [`mt_get_message_text`](mt_get_message_text)
 - [`mt_handling_total`](mt_handling_total) Filter the handling ticket based on gateway selected.
-- [`mt_max_sale_per_event`](mt_max_sale_per_event) Filter maximum sale per event. Limits number of tickets that can be purchased at a time.
 - [`mt_price_in_label`](mt_price_in_label) Filter whether the price should be shown in the label or as an aria-described field after the input.
 - [`mt_sales_closed`](mt_sales_closed)
 - [`mt_show_form_when_soldout`](mt_show_form_when_soldout) Filter to set whether the 'add to cart' form should be visible when the engagement is sold out.
@@ -71,12 +70,13 @@
 - [`mt_generate_ticket_id`](mt_generate_ticket_id)
 - [`mt_handle_custom_cart_data`](mt_handle_custom_cart_data)
 - [`mt_is_virtual_inventory`](mt_is_virtual_inventory) Filter whether a particular event uses virtual inventory. Return 'virtual' to use the virtual inventory, 'actual' to use completed purchases only.
-- [`mt_save_payment_fields`](mt_save_payment_fields) Action run when payment is saved.
 - [`mt_virtual_inventory`](mt_virtual_inventory) Filter the virtual inventory array.
 
 ## mt-cart.php
 
+- [`mt_apply_total_discount`](mt_apply_total_discount)
 - [`mt_cart_custom_confirmations`](mt_cart_custom_confirmations) Filter cart custom field confirmations when generating the payment confirmation screen.
+- [`mt_cart_custom_fields`](mt_cart_custom_fields) Filter cart custom fields when generating template tags.
 - [`mt_cart_datetime`](mt_cart_datetime)
 - [`mt_cart_handling_text`](mt_cart_handling_text)
 - [`mt_cart_hidden_fields`](mt_cart_hidden_fields)
@@ -89,6 +89,7 @@
 - [`mt_confirmed_transaction_before`](mt_confirmed_transaction_before) Filter messages shown above a transaction that has been confirmed.
 - [`mt_content_after_cart`](mt_content_after_cart)
 - [`mt_content_before_cart`](mt_content_before_cart)
+- [`mt_custom_charges`](mt_custom_charges)
 - [`mt_custom_notices`](mt_custom_notices)
 - [`mt_filter_custom_field_output`](mt_filter_custom_field_output)
 - [`mt_form_wrapper`](mt_form_wrapper)
@@ -99,6 +100,7 @@
 - [`mt_invite_login_or_register`](mt_invite_login_or_register)
 - [`mt_link_title`](mt_link_title) Filter the title used in the My Tickets shopping cart for an event.
 - [`mt_login_html`](mt_login_html)
+- [`mt_max_sale_per_event`](mt_max_sale_per_event) Filter maximum sale per event. Limits number of tickets that can be purchased at a time.
 - [`mt_no_multiple_registration`](mt_no_multiple_registration)
 - [`mt_payment_form_args`](mt_payment_form_args)
 - [`mt_purchase_completed`](mt_purchase_completed) Purchase is now completed.
@@ -112,6 +114,7 @@
 - [`mt_shipping_fields`](mt_shipping_fields)
 - [`mt_show_in_cart_fields`](mt_show_in_cart_fields) Show custom fields associated with individual cart items.
 - [`mt_submit_button_text`](mt_submit_button_text) Filter the submit button text.
+- [`mt_the_title`](mt_the_title) Filter the event title as shown on tickets.
 - [`mt_ticket_sales_closed`](mt_ticket_sales_closed) Executed an action when ticket sales are transitioned from open to closed.
 - [`mt_ticket_type_close_sales`](mt_ticket_type_close_sales) Executed an action when ticket sales are transitioned from open to closed for a specific ticket type.
 - [`mt_ticketing_availability`](mt_ticketing_availability)
@@ -120,8 +123,11 @@
 
 - [`mt_add_custom_fields`](mt_add_custom_fields)
 - [`mt_format_transaction`](mt_format_transaction)
+- [`mt_modify_email_body`](mt_modify_email_body) Filter the recipient of admin closure and sold out email notifications.
+- [`mt_opt_out_text`](mt_opt_out_text)
 - [`mt_payment_purchase_information_bottom`](mt_payment_purchase_information_bottom) Append data at the bottom of the payment information sidebar.
 - [`mt_payment_purchase_information_top`](mt_payment_purchase_information_top) Append data at the top of the payment information sidebar.
+- [`mt_save_payment_fields`](mt_save_payment_fields) Action run when payment is saved.
 - [`mt_show_in_payment_fields`](mt_show_in_payment_fields) Append custom field data at end of the payment information sidebar, inside the 'Custom Field Data' section.
 
 ## mt-fields-api.php
@@ -142,7 +148,6 @@
 
 ## mt-notifications.php
 
-- [`mt_apply_total_discount`](mt_apply_total_discount)
 - [`mt_closure_body`](mt_closure_body) Filter the "ticket sales closed" email body sent to administrators.
 - [`mt_closure_recipient`](mt_closure_recipient) Filter the recipient of admin closure and sold out email notifications.
 - [`mt_closure_subject`](mt_closure_subject) Filter the "ticket sales closed" email subject sent to administrators.
@@ -196,8 +201,6 @@
 - [`mt_default_report_start_date`](mt_default_report_start_date) Set default report start date for initial view on reports by time.
 - [`mt_format_report_field`](mt_format_report_field) Apply custom formatting on a custom field value in reports.
 - [`mt_header_columns`](mt_header_columns) Filter the column headers.
-- [`mt_modify_email_body`](mt_modify_email_body) Filter the recipient of admin closure and sold out email notifications.
-- [`mt_opt_out_text`](mt_opt_out_text)
 - [`mt_printable_report_back`](mt_printable_report_back)
 - [`mt_reports_age_limit`](mt_reports_age_limit) Filter the event age limit applied for showing events in the reports dropdown.
 - [`mt_select_events_args`](mt_select_events_args) Filter the arguments used to select events shown in the reports dropdown.
@@ -205,7 +208,6 @@
 
 ## mt-settings.php
 
-- [`mt_cart_custom_fields`](mt_cart_custom_fields) Filter cart custom fields when generating the shopping cart.
 - [`mt_datepicker_html`](mt_datepicker_html) Filter the My Tickets datepicker output.
 - [`mt_display_tags`](mt_display_tags)
 - [`mt_license_fields`](mt_license_fields)
@@ -227,7 +229,6 @@
 - [`mt_hcard`](mt_hcard) Filter the hcard output in My Tickets.
 - [`mt_qrcode_options`](mt_qrcode_options) Filter QRCode configuration options passed to QROptions. See https://github.com/chillerlan/php-qrcode/wiki/Advanced-usage.
 - [`mt_show_total`](mt_show_total) Update total paid shown on receipt.
-- [`mt_the_title`](mt_the_title) Filter the event title shown in the My Tickets reports dropdown.
 - [`mt_ticket_type`](mt_ticket_type) Filter the ticket type label shown on tickets.
 - [`mt_ticket_validity_expiration_date`](mt_ticket_validity_expiration_date)
 - [`mt_ticket_validity_sale_date`](mt_ticket_validity_sale_date)
@@ -260,12 +261,11 @@
 
 ## offline.php
 
-- [`mt_custom_charges`](mt_custom_charges)
-- [`mt_gateway_button_text`](mt_gateway_button_text)
 - [`mt_offline_form`](mt_offline_form)
 
 ## paypal.php
 
+- [`mt_gateway_button_text`](mt_gateway_button_text)
 - [`mt_paypal_form`](mt_paypal_form)
 - [`mt_paypal_item_name`](mt_paypal_item_name)
 

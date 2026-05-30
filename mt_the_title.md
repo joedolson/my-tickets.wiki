@@ -1,5 +1,5 @@
 
-Filter the event title shown in the My Tickets reports dropdown.
+Filter the event title as shown on tickets.
 
 ## Auto-generated Example
 
@@ -8,7 +8,7 @@ add_filter(
    'mt_the_title',
     function(
         string $post_title,
-        WP_Post $post
+        object $ticket
     ) {
         // Your code here.
         return $post_title;
@@ -20,18 +20,14 @@ add_filter(
 
 ## Parameters
 
-- *`string`* `$post_title` The Post Title.
-- *`WP_Post`* `$post` Post object.
-
-## Returns
-
-`string` 
+- *`string`* `$post_title` The event title.
+- *`object`* `$ticket` The ticket object.
 
 ## Files
 
-- [src/mt-templating.php:583](https://github.com/joedolson/my-tickets/blob/master/src/mt-templating.php#L583)
+- [src/mt-cart.php:982](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L982)
 ```php
-apply_filters( 'mt_the_title', $ticket->post_title, $ticket )
+apply_filters( 'mt_the_title', $event_title, $event )
 ```
 
 - [src/mt-reports.php:635](https://github.com/joedolson/my-tickets/blob/master/src/mt-reports.php#L635)
@@ -39,9 +35,9 @@ apply_filters( 'mt_the_title', $ticket->post_title, $ticket )
 apply_filters( 'mt_the_title', $post->post_title, $post )
 ```
 
-- [src/mt-cart.php:982](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L982)
+- [src/mt-templating.php:583](https://github.com/joedolson/my-tickets/blob/master/src/mt-templating.php#L583)
 ```php
-apply_filters( 'mt_the_title', $event_title, $event )
+apply_filters( 'mt_the_title', $ticket->post_title, $ticket )
 ```
 
 
