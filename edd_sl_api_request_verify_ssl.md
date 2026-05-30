@@ -22,7 +22,7 @@ add_filter(
 
 ## Files
 
-- [src/updates/EDD_SL_Plugin_Updater.php:500](https://github.com/joedolson/my-tickets/blob/master/src/updates/EDD_SL_Plugin_Updater.php#L500)
+- [src/updates/EDD_SL_Plugin_Updater.php:704](https://github.com/joedolson/my-tickets/blob/master/src/updates/EDD_SL_Plugin_Updater.php#L704)
 ```php
 apply_filters( 'edd_sl_api_request_verify_ssl', true, $this )
 ```

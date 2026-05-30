@@ -2,6 +2,8 @@
 ## EDD_SL_Plugin_Updater.php
 
 - [`edd_sl_api_request_verify_ssl`](edd_sl_api_request_verify_ssl)
+- [`edd_sl_plugin_updater_api_params`](edd_sl_plugin_updater_api_params) Filters the parameters sent in the API request.
+- [`post_edd_sl_plugin_updater_setup`](post_edd_sl_plugin_updater_setup) Fires after the $edd_plugin_data is setup.
 
 ## bulk-tickets.php
 
