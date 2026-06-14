@@ -17,24 +17,7 @@ add_filter(
 
 - *`array`* `$options` Array of available ticket types.
 
-## Returns
-
-`array` 
-
 ## Files
-
-- [src/mt-ticketing-settings.php:160](https://github.com/joedolson/my-tickets/blob/master/src/mt-ticketing-settings.php#L160)
-```php
-apply_filters(
-									'mt_registration_tickets_options',
-									array(
-										'printable' => __( 'Printable', 'my-tickets' ),
-										'eticket'   => __( 'E-tickets', 'my-tickets' ),
-										'postal'    => __( 'Postal Mail', 'my-tickets' ),
-										'willcall'  => __( 'Pick up at box office', 'my-tickets' ),
-									)
-								)
-```
 
 - [src/mt-cpt.php:177](https://github.com/joedolson/my-tickets/blob/master/src/mt-cpt.php#L177)
 ```php
@@ -47,6 +30,19 @@ apply_filters(
 						'willcall'  => __( 'Pick up at box office', 'my-tickets' ),
 					)
 				)
+```
+
+- [src/mt-ticketing-settings.php:160](https://github.com/joedolson/my-tickets/blob/master/src/mt-ticketing-settings.php#L160)
+```php
+apply_filters(
+									'mt_registration_tickets_options',
+									array(
+										'printable' => __( 'Printable', 'my-tickets' ),
+										'eticket'   => __( 'E-tickets', 'my-tickets' ),
+										'postal'    => __( 'Postal Mail', 'my-tickets' ),
+										'willcall'  => __( 'Pick up at box office', 'my-tickets' ),
+									)
+								)
 ```
 
 

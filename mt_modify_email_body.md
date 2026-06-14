@@ -23,9 +23,9 @@ add_filter(
 
 ## Files
 
-- [src/mt-cpt.php:133](https://github.com/joedolson/my-tickets/blob/master/src/mt-cpt.php#L133)
+- [src/mt-reports.php:1385](https://github.com/joedolson/my-tickets/blob/master/src/mt-reports.php#L1385)
 ```php
-apply_filters( 'mt_modify_email_body', $body )
+apply_filters( 'mt_modify_email_body', $body, 'purchaser' )
 ```
 
 - [src/mt-notifications.php:590](https://github.com/joedolson/my-tickets/blob/master/src/mt-notifications.php#L590)
@@ -43,9 +43,9 @@ apply_filters( 'mt_modify_email_body', $body2, 'admin' )
 apply_filters( 'mt_modify_email_body', $body, 'admin' )
 ```
 
-- [src/mt-reports.php:1385](https://github.com/joedolson/my-tickets/blob/master/src/mt-reports.php#L1385)
+- [src/mt-cpt.php:133](https://github.com/joedolson/my-tickets/blob/master/src/mt-cpt.php#L133)
 ```php
-apply_filters( 'mt_modify_email_body', $body, 'purchaser' )
+apply_filters( 'mt_modify_email_body', $body )
 ```
 
 
