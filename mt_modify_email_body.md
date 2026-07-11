@@ -28,17 +28,17 @@ add_filter(
 apply_filters( 'mt_modify_email_body', $body, 'purchaser' )
 ```
 
-- [src/mt-notifications.php:590](https://github.com/joedolson/my-tickets/blob/master/src/mt-notifications.php#L590)
+- [src/mt-notifications.php:608](https://github.com/joedolson/my-tickets/blob/master/src/mt-notifications.php#L608)
 ```php
 apply_filters( 'mt_modify_email_body', $body, 'purchaser' )
 ```
 
-- [src/mt-notifications.php:607](https://github.com/joedolson/my-tickets/blob/master/src/mt-notifications.php#L607)
+- [src/mt-notifications.php:625](https://github.com/joedolson/my-tickets/blob/master/src/mt-notifications.php#L625)
 ```php
 apply_filters( 'mt_modify_email_body', $body2, 'admin' )
 ```
 
-- [src/mt-notifications.php:1013](https://github.com/joedolson/my-tickets/blob/master/src/mt-notifications.php#L1013)
+- [src/mt-notifications.php:1031](https://github.com/joedolson/my-tickets/blob/master/src/mt-notifications.php#L1031)
 ```php
 apply_filters( 'mt_modify_email_body', $body, 'admin' )
 ```

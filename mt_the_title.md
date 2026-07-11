@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-templating.php:583](https://github.com/joedolson/my-tickets/blob/master/src/mt-templating.php#L583)
+- [src/mt-templating.php:587](https://github.com/joedolson/my-tickets/blob/master/src/mt-templating.php#L587)
 ```php
 apply_filters( 'mt_the_title', $ticket->post_title, $ticket )
 ```

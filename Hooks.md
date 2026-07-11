@@ -62,12 +62,14 @@
 
 ## mt-cart-handler.php
 
+- [`mt_acquire_db_lock`](mt_acquire_db_lock) Filter the result of a database advisory lock acquisition.
 - [`mt_after_insert_payment`](mt_after_insert_payment) Action immediately after new payment post is created.
 - [`mt_apply_discounts`](mt_apply_discounts)
 - [`mt_cached_pages_to_refresh`](mt_cached_pages_to_refresh)
 - [`mt_generate_ticket_id`](mt_generate_ticket_id)
 - [`mt_handle_custom_cart_data`](mt_handle_custom_cart_data)
 - [`mt_is_virtual_inventory`](mt_is_virtual_inventory) Filter whether a particular event uses virtual inventory. Return 'virtual' to use the virtual inventory, 'actual' to use completed purchases only.
+- [`mt_release_db_lock`](mt_release_db_lock) Filter the result of a database advisory lock release.
 - [`mt_save_payment_fields`](mt_save_payment_fields) Action run when payment is saved.
 - [`mt_virtual_inventory`](mt_virtual_inventory) Filter the virtual inventory array.
 

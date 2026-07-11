@@ -25,7 +25,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-templating.php:906](https://github.com/joedolson/my-tickets/blob/master/src/mt-templating.php#L906)
+- [src/mt-templating.php:910](https://github.com/joedolson/my-tickets/blob/master/src/mt-templating.php#L910)
 ```php
 apply_filters( 'mt_create_location_object', false, $location_id )
 ```

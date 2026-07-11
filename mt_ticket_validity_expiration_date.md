@@ -22,7 +22,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-templating.php:1104](https://github.com/joedolson/my-tickets/blob/master/src/mt-templating.php#L1104)
+- [src/mt-templating.php:1108](https://github.com/joedolson/my-tickets/blob/master/src/mt-templating.php#L1108)
 ```php
 apply_filters( 'mt_ticket_validity_expiration_date', __( '<strong>Expires:</strong> %s', 'my-tickets' ), $event_data )
 ```
