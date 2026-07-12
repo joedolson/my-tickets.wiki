@@ -16,7 +16,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-cart-handler.php:817](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart-handler.php#L817)
+- [src/mt-cart-handler.php:815](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart-handler.php#L815)
 ```php
 apply_filters( 'mt_cached_pages_to_refresh', array( $receipts, $tickets, $purchase ) )
 ```
