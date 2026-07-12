@@ -38,17 +38,17 @@ apply_filters( 'mt_format_array', '', 'tickets', $ticket_array, $id, 'email' )
 apply_filters( 'mt_format_array', '', 'ticket_ids', array_keys( $ticket_array ), $id, 'email' )
 ```
 
-- [src/mt-notifications.php:489](https://github.com/joedolson/my-tickets/blob/master/src/mt-notifications.php#L489)
+- [src/mt-notifications.php:491](https://github.com/joedolson/my-tickets/blob/master/src/mt-notifications.php#L491)
 ```php
 apply_filters( 'mt_format_array', '', 'purchase', $purchased, $id, 'email' )
 ```
 
-- [src/mt-notifications.php:499](https://github.com/joedolson/my-tickets/blob/master/src/mt-notifications.php#L499)
+- [src/mt-notifications.php:501](https://github.com/joedolson/my-tickets/blob/master/src/mt-notifications.php#L501)
 ```php
 apply_filters( 'mt_format_array', '', 'address', $address, $id, 'email' )
 ```
 
-- [src/mt-notifications.php:500](https://github.com/joedolson/my-tickets/blob/master/src/mt-notifications.php#L500)
+- [src/mt-notifications.php:502](https://github.com/joedolson/my-tickets/blob/master/src/mt-notifications.php#L502)
 ```php
 apply_filters( 'mt_format_array', '', 'transaction', $transaction_data, $id, 'email' )
 ```
