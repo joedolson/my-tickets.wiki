@@ -16,7 +16,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-notifications.php:210](https://github.com/joedolson/my-tickets/blob/master/src/mt-notifications.php#L210)
+- [src/mt-notifications.php:214](https://github.com/joedolson/my-tickets/blob/master/src/mt-notifications.php#L214)
 ```php
 apply_filters( 'mt_handling_charge_of', sprintf( __( '(Per-ticket handling charge of %s)', 'my-tickets' ), mt_money_format( $handling ) ) )
 ```

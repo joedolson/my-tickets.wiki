@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-notifications.php:118](https://github.com/joedolson/my-tickets/blob/master/src/mt-notifications.php#L118)
+- [src/mt-notifications.php:122](https://github.com/joedolson/my-tickets/blob/master/src/mt-notifications.php#L122)
 ```php
 apply_filters( 'mt_get_event_link', $url, $event_id )
 ```

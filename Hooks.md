@@ -5,6 +5,10 @@
 - [`edd_sl_plugin_updater_api_params`](edd_sl_plugin_updater_api_params) Filters the parameters sent in the API request.
 - [`post_edd_sl_plugin_updater_setup`](post_edd_sl_plugin_updater_setup) Fires after the $edd_plugin_data is setup.
 
+## bulk-tickets.php
+
+- [`mt_custom_ticket`](mt_custom_ticket)
+
 ## class-mt-short-cart-widget.php
 
 - [`widget_title`](widget_title)
@@ -70,13 +74,11 @@
 - [`mt_handle_custom_cart_data`](mt_handle_custom_cart_data)
 - [`mt_is_virtual_inventory`](mt_is_virtual_inventory) Filter whether a particular event uses virtual inventory. Return 'virtual' to use the virtual inventory, 'actual' to use completed purchases only.
 - [`mt_release_db_lock`](mt_release_db_lock) Filter the result of a database advisory lock release.
-- [`mt_save_payment_fields`](mt_save_payment_fields) Action run when payment is saved.
 - [`mt_virtual_inventory`](mt_virtual_inventory) Filter the virtual inventory array.
 
 ## mt-cart.php
 
 - [`mt_cart_custom_confirmations`](mt_cart_custom_confirmations) Filter cart custom field confirmations when generating the payment confirmation screen.
-- [`mt_cart_custom_fields`](mt_cart_custom_fields) Filter cart custom fields when generating template tags.
 - [`mt_cart_datetime`](mt_cart_datetime)
 - [`mt_cart_handling_text`](mt_cart_handling_text)
 - [`mt_cart_hidden_fields`](mt_cart_hidden_fields)
@@ -121,9 +123,12 @@
 
 - [`mt_add_custom_fields`](mt_add_custom_fields)
 - [`mt_format_transaction`](mt_format_transaction)
+- [`mt_modify_email_body`](mt_modify_email_body) Filter the recipient of admin closure and sold out email notifications.
+- [`mt_opt_out_text`](mt_opt_out_text)
 - [`mt_payment_purchase_information_bottom`](mt_payment_purchase_information_bottom) Append data at the bottom of the payment information sidebar.
 - [`mt_payment_purchase_information_top`](mt_payment_purchase_information_top) Append data at the top of the payment information sidebar.
 - [`mt_registration_tickets_options`](mt_registration_tickets_options) Filter ticketing options available.
+- [`mt_save_payment_fields`](mt_save_payment_fields) Action run when payment is saved.
 - [`mt_show_in_payment_fields`](mt_show_in_payment_fields) Append custom field data at end of the payment information sidebar, inside the 'Custom Field Data' section.
 
 ## mt-fields-api.php
@@ -198,15 +203,15 @@
 - [`mt_default_report_start_date`](mt_default_report_start_date) Set default report start date for initial view on reports by time.
 - [`mt_format_report_field`](mt_format_report_field) Apply custom formatting on a custom field value in reports.
 - [`mt_header_columns`](mt_header_columns) Filter the column headers.
-- [`mt_modify_email_body`](mt_modify_email_body) Filter the recipient of admin closure and sold out email notifications.
-- [`mt_opt_out_text`](mt_opt_out_text)
 - [`mt_printable_report_back`](mt_printable_report_back)
 - [`mt_reports_age_limit`](mt_reports_age_limit) Filter the event age limit applied for showing events in the reports dropdown.
 - [`mt_select_events_args`](mt_select_events_args) Filter the arguments used to select events shown in the reports dropdown.
 - [`mt_select_events_count`](mt_select_events_count)
+- [`mt_the_title`](mt_the_title) Filter the event title as shown on tickets.
 
 ## mt-settings.php
 
+- [`mt_cart_custom_fields`](mt_cart_custom_fields) Filter cart custom fields when generating the shopping cart.
 - [`mt_datepicker_html`](mt_datepicker_html) Filter the My Tickets datepicker output.
 - [`mt_display_tags`](mt_display_tags)
 - [`mt_license_fields`](mt_license_fields)
@@ -228,7 +233,6 @@
 - [`mt_hcard`](mt_hcard) Filter the hcard output in My Tickets.
 - [`mt_qrcode_options`](mt_qrcode_options) Filter QRCode configuration options passed to QROptions. See https://github.com/chillerlan/php-qrcode/wiki/Advanced-usage.
 - [`mt_show_total`](mt_show_total) Update total paid shown on receipt.
-- [`mt_the_title`](mt_the_title) Filter the event title shown in the My Tickets reports dropdown.
 - [`mt_ticket_type`](mt_ticket_type) Filter the ticket type label shown on tickets.
 - [`mt_ticket_validity_expiration_date`](mt_ticket_validity_expiration_date)
 - [`mt_ticket_validity_sale_date`](mt_ticket_validity_sale_date)
@@ -272,7 +276,3 @@
 ## receipt.php
 
 - [`mt_custom_receipt`](mt_custom_receipt)
-
-## tickets.php
-
-- [`mt_custom_ticket`](mt_custom_ticket)

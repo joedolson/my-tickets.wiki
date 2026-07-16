@@ -22,7 +22,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-notifications.php:237](https://github.com/joedolson/my-tickets/blob/master/src/mt-notifications.php#L237)
+- [src/mt-notifications.php:241](https://github.com/joedolson/my-tickets/blob/master/src/mt-notifications.php#L241)
 ```php
 apply_filters( 'mt_apply_total_discount', $total, $payment_id )
 ```
