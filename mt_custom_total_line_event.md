@@ -22,7 +22,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-reports.php:384](https://github.com/joedolson/my-tickets/blob/master/src/mt-reports.php#L384)
+- [src/mt-reports.php:390](https://github.com/joedolson/my-tickets/blob/master/src/mt-reports.php#L390)
 ```php
 apply_filters( 'mt_custom_total_line_event', '', $event_id )
 ```

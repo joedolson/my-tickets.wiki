@@ -16,7 +16,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-reports.php:562](https://github.com/joedolson/my-tickets/blob/master/src/mt-reports.php#L562)
+- [src/mt-reports.php:574](https://github.com/joedolson/my-tickets/blob/master/src/mt-reports.php#L574)
 ```php
 apply_filters( 'mt_select_events_count', 100 )
 ```
