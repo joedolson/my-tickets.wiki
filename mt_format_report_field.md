@@ -33,12 +33,12 @@ add_filter(
 
 ## Files
 
-- [src/mt-reports.php:799](https://github.com/joedolson/my-tickets/blob/master/src/mt-reports.php#L799)
+- [src/mt-reports.php:807](https://github.com/joedolson/my-tickets/blob/master/src/mt-reports.php#L807)
 ```php
 apply_filters( 'mt_format_report_field', $cstring, get_post_meta( $payment_id, $name, true ), $payment_id, $name )
 ```
 
-- [src/mt-reports.php:1312](https://github.com/joedolson/my-tickets/blob/master/src/mt-reports.php#L1312)
+- [src/mt-reports.php:1320](https://github.com/joedolson/my-tickets/blob/master/src/mt-reports.php#L1320)
 ```php
 apply_filters( 'mt_format_report_field', $cstring, get_post_meta( $post->ID, $name, true ), $post->ID, $name )
 ```

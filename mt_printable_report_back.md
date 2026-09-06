@@ -16,7 +16,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-reports.php:87](https://github.com/joedolson/my-tickets/blob/master/src/mt-reports.php#L87)
+- [src/mt-reports.php:95](https://github.com/joedolson/my-tickets/blob/master/src/mt-reports.php#L95)
 ```php
 apply_filters( 'mt_printable_report_back', 'admin.php?page=mt-reports&mt-event-report=' . $report_type . '&event_id=' . $event_id )
 ```

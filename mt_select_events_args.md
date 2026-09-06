@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-reports.php:598](https://github.com/joedolson/my-tickets/blob/master/src/mt-reports.php#L598)
+- [src/mt-reports.php:606](https://github.com/joedolson/my-tickets/blob/master/src/mt-reports.php#L606)
 ```php
 apply_filters( 'mt_select_events_args', $args )
 ```
