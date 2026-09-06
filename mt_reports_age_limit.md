@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-reports.php:641](https://github.com/joedolson/my-tickets/blob/master/src/mt-reports.php#L641)
+- [src/mt-reports.php:642](https://github.com/joedolson/my-tickets/blob/master/src/mt-reports.php#L642)
 ```php
 apply_filters( 'mt_reports_age_limit', mt_current_time() - ( YEAR_IN_SECONDS * 2 ) )
 ```

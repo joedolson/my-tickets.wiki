@@ -31,7 +31,7 @@ add_filter(
 apply_filters( 'mt_opt_out_text', $opt_out, $opt_out_url, $id, 'single' )
 ```
 
-- [src/mt-reports.php:1482](https://github.com/joedolson/my-tickets/blob/master/src/mt-reports.php#L1482)
+- [src/mt-reports.php:1472](https://github.com/joedolson/my-tickets/blob/master/src/mt-reports.php#L1472)
 ```php
 apply_filters( 'mt_opt_out_text', $opt_out, $opt_out_url, $event_id, 'bulk' )
 ```

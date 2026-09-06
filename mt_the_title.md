@@ -39,7 +39,7 @@ apply_filters( 'mt_the_title', $ticket->post_title, $ticket )
 apply_filters( 'mt_the_title', $event_title, $event )
 ```
 
-- [src/mt-reports.php:660](https://github.com/joedolson/my-tickets/blob/master/src/mt-reports.php#L660)
+- [src/mt-reports.php:661](https://github.com/joedolson/my-tickets/blob/master/src/mt-reports.php#L661)
 ```php
 apply_filters( 'mt_the_title', $post->post_title, $post )
 ```
