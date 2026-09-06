@@ -34,14 +34,14 @@ add_filter(
 apply_filters( 'mt_the_title', $ticket->post_title, $ticket )
 ```
 
-- [src/mt-reports.php:647](https://github.com/joedolson/my-tickets/blob/master/src/mt-reports.php#L647)
-```php
-apply_filters( 'mt_the_title', $post->post_title, $post )
-```
-
 - [src/mt-cart.php:982](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L982)
 ```php
 apply_filters( 'mt_the_title', $event_title, $event )
+```
+
+- [src/mt-reports.php:652](https://github.com/joedolson/my-tickets/blob/master/src/mt-reports.php#L652)
+```php
+apply_filters( 'mt_the_title', $post->post_title, $post )
 ```
 
 

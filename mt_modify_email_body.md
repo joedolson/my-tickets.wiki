@@ -21,17 +21,11 @@ add_filter(
 - *`string`* `$email` Email address of recipient.
 - *`int`* `$event` Event Post ID.
 
+## Returns
+
+`string` 
+
 ## Files
-
-- [src/mt-reports.php:1403](https://github.com/joedolson/my-tickets/blob/master/src/mt-reports.php#L1403)
-```php
-apply_filters( 'mt_modify_email_body', $body, 'purchaser' )
-```
-
-- [src/mt-cpt.php:133](https://github.com/joedolson/my-tickets/blob/master/src/mt-cpt.php#L133)
-```php
-apply_filters( 'mt_modify_email_body', $body )
-```
 
 - [src/mt-notifications.php:614](https://github.com/joedolson/my-tickets/blob/master/src/mt-notifications.php#L614)
 ```php
@@ -46,6 +40,16 @@ apply_filters( 'mt_modify_email_body', $body2, 'admin' )
 - [src/mt-notifications.php:1037](https://github.com/joedolson/my-tickets/blob/master/src/mt-notifications.php#L1037)
 ```php
 apply_filters( 'mt_modify_email_body', $body, 'admin' )
+```
+
+- [src/mt-cpt.php:133](https://github.com/joedolson/my-tickets/blob/master/src/mt-cpt.php#L133)
+```php
+apply_filters( 'mt_modify_email_body', $body )
+```
+
+- [src/mt-reports.php:1485](https://github.com/joedolson/my-tickets/blob/master/src/mt-reports.php#L1485)
+```php
+apply_filters( 'mt_modify_email_body', $body, 'purchaser' )
 ```
 
 
