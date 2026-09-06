@@ -38,7 +38,7 @@ add_filter(
 apply_filters( 'mt_format_report_field', $cstring, get_post_meta( $payment_id, $name, true ), $payment_id, $name )
 ```
 
-- [src/mt-reports.php:1309](https://github.com/joedolson/my-tickets/blob/master/src/mt-reports.php#L1309)
+- [src/mt-reports.php:1326](https://github.com/joedolson/my-tickets/blob/master/src/mt-reports.php#L1326)
 ```php
 apply_filters( 'mt_format_report_field', $cstring, get_post_meta( $post->ID, $name, true ), $post->ID, $name )
 ```
