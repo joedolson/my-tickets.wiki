@@ -31,7 +31,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-add-to-cart.php:576](https://github.com/joedolson/my-tickets/blob/master/src/mt-add-to-cart.php#L576)
+- [src/mt-add-to-cart.php:577](https://github.com/joedolson/my-tickets/blob/master/src/mt-add-to-cart.php#L577)
 ```php
 apply_filters( 'mt_ticket_price_label', $price, $ticket_type['price'], $ticket_handling )
 ```

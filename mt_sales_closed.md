@@ -16,7 +16,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-add-to-cart.php:352](https://github.com/joedolson/my-tickets/blob/master/src/mt-add-to-cart.php#L352)
+- [src/mt-add-to-cart.php:353](https://github.com/joedolson/my-tickets/blob/master/src/mt-add-to-cart.php#L353)
 ```php
 apply_filters( 'mt_sales_closed', $sales_closed )
 ```

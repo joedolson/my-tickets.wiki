@@ -34,7 +34,7 @@ add_filter(
 apply_filters( 'mt_the_title', $ticket->post_title, $ticket )
 ```
 
-- [src/mt-cart.php:982](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L982)
+- [src/mt-cart.php:987](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L987)
 ```php
 apply_filters( 'mt_the_title', $event_title, $event )
 ```

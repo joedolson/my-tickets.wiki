@@ -16,7 +16,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-cart.php:1257](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L1257)
+- [src/mt-cart.php:1262](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L1262)
 ```php
 apply_filters(
 			'mt_payment_form_args',

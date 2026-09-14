@@ -27,12 +27,12 @@ add_filter(
 
 ## Files
 
-- [src/mt-add-to-cart.php:563](https://github.com/joedolson/my-tickets/blob/master/src/mt-add-to-cart.php#L563)
+- [src/mt-add-to-cart.php:564](https://github.com/joedolson/my-tickets/blob/master/src/mt-add-to-cart.php#L564)
 ```php
 apply_filters( 'mt_ticket_handling_price', $options['mt_ticket_handling'], $event_id, $type )
 ```
 
-- [src/mt-add-to-cart.php:1081](https://github.com/joedolson/my-tickets/blob/master/src/mt-add-to-cart.php#L1081)
+- [src/mt-add-to-cart.php:1082](https://github.com/joedolson/my-tickets/blob/master/src/mt-add-to-cart.php#L1082)
 ```php
 apply_filters( 'mt_ticket_handling_price', $options['mt_ticket_handling'], $event, $type )
 ```

@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-add-to-cart.php:962](https://github.com/joedolson/my-tickets/blob/master/src/mt-add-to-cart.php#L962)
+- [src/mt-add-to-cart.php:963](https://github.com/joedolson/my-tickets/blob/master/src/mt-add-to-cart.php#L963)
 ```php
 apply_filters( 'mt_admin_only_ticket', false, $type )
 ```

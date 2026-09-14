@@ -34,7 +34,7 @@ add_filter(
 apply_filters( 'mt_submit_button_text', $text, $current_gate )
 ```
 
-- [src/mt-cart.php:864](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L864)
+- [src/mt-cart.php:869](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L869)
 ```php
 apply_filters( 'mt_submit_button_text', $text, $current_gate )
 ```

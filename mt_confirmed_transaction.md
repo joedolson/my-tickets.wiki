@@ -33,7 +33,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-cart.php:927](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L927)
+- [src/mt-cart.php:932](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L932)
 ```php
 apply_filters( 'mt_confirmed_transaction', '', $receipt, $purchase, $post_id )
 ```

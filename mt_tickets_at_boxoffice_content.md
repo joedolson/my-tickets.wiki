@@ -31,7 +31,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-add-to-cart.php:380](https://github.com/joedolson/my-tickets/blob/master/src/mt-add-to-cart.php#L380)
+- [src/mt-add-to-cart.php:381](https://github.com/joedolson/my-tickets/blob/master/src/mt-add-to-cart.php#L381)
 ```php
 apply_filters( 'mt_tickets_at_boxoffice_content', '', $event_id, $registration )
 ```

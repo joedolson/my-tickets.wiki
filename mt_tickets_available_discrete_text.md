@@ -31,7 +31,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-add-to-cart.php:743](https://github.com/joedolson/my-tickets/blob/master/src/mt-add-to-cart.php#L743)
+- [src/mt-add-to-cart.php:744](https://github.com/joedolson/my-tickets/blob/master/src/mt-add-to-cart.php#L744)
 ```php
 apply_filters(
 					'mt_tickets_available_discrete_text',

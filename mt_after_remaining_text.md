@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-add-to-cart.php:769](https://github.com/joedolson/my-tickets/blob/master/src/mt-add-to-cart.php#L769)
+- [src/mt-add-to-cart.php:770](https://github.com/joedolson/my-tickets/blob/master/src/mt-add-to-cart.php#L770)
 ```php
 apply_filters( 'mt_after_remaining_text', '', $event_id, $type, $tickets_remaining )
 ```

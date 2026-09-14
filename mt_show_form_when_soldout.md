@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-add-to-cart.php:233](https://github.com/joedolson/my-tickets/blob/master/src/mt-add-to-cart.php#L233)
+- [src/mt-add-to-cart.php:234](https://github.com/joedolson/my-tickets/blob/master/src/mt-add-to-cart.php#L234)
 ```php
 apply_filters( 'mt_show_form_when_soldout', true, $event_id )
 ```

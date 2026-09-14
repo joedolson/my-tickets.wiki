@@ -16,7 +16,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-add-to-cart.php:294](https://github.com/joedolson/my-tickets/blob/master/src/mt-add-to-cart.php#L294)
+- [src/mt-add-to-cart.php:295](https://github.com/joedolson/my-tickets/blob/master/src/mt-add-to-cart.php#L295)
 ```php
 apply_filters( 'mt_cannot_send_by_email_text', __( 'Tickets for this event cannot be sent by mail.', 'my-tickets' ) )
 ```

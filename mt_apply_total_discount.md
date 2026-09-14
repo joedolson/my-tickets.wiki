@@ -27,7 +27,7 @@ add_filter(
 apply_filters( 'mt_apply_total_discount', $total, $payment_id )
 ```
 
-- [src/mt-cart.php:1192](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L1192)
+- [src/mt-cart.php:1197](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L1197)
 ```php
 apply_filters( 'mt_apply_total_discount', $total, $payment_id )
 ```

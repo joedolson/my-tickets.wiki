@@ -22,7 +22,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-add-to-cart.php:296](https://github.com/joedolson/my-tickets/blob/master/src/mt-add-to-cart.php#L296)
+- [src/mt-add-to-cart.php:297](https://github.com/joedolson/my-tickets/blob/master/src/mt-add-to-cart.php#L297)
 ```php
 apply_filters( 'mt_button_legend_text', $legend, $registration )
 ```
