@@ -10,13 +10,14 @@ add_filter(
         string $remaining,
         int $event_id,
         string $type,
-        int $tickets_remaining.
+        int $tickets_remaining.,
+        bool $type_sales_closed
     ) {
         // Your code here.
         return $remaining;
     },
     10,
-    4
+    5
 );
 ```
 
@@ -26,12 +27,13 @@ add_filter(
 - *`int`* `$event_id` Current event ID.
 - *`string`* `$type` Ticket type displayed.
 - *`int`* `$tickets_remaining.` Number of tickets left.
+- *`bool`* `$type_sales_closed` Whether ticket sales are closed.
 
 ## Files
 
-- [src/mt-add-to-cart.php:770](https://github.com/joedolson/my-tickets/blob/master/src/mt-add-to-cart.php#L770)
+- [src/mt-add-to-cart.php:775](https://github.com/joedolson/my-tickets/blob/master/src/mt-add-to-cart.php#L775)
 ```php
-apply_filters( 'mt_after_remaining_text', '', $event_id, $type, $tickets_remaining )
+apply_filters( 'mt_after_remaining_text', '', $event_id, $type, $tickets_remaining, $type_sales_closed )
 ```
 
 

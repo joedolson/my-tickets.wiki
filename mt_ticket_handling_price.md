@@ -32,7 +32,7 @@ add_filter(
 apply_filters( 'mt_ticket_handling_price', $options['mt_ticket_handling'], $event_id, $type )
 ```
 
-- [src/mt-add-to-cart.php:1082](https://github.com/joedolson/my-tickets/blob/master/src/mt-add-to-cart.php#L1082)
+- [src/mt-add-to-cart.php:1087](https://github.com/joedolson/my-tickets/blob/master/src/mt-add-to-cart.php#L1087)
 ```php
 apply_filters( 'mt_ticket_handling_price', $options['mt_ticket_handling'], $event, $type )
 ```

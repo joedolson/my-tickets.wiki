@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-add-to-cart.php:1110](https://github.com/joedolson/my-tickets/blob/master/src/mt-add-to-cart.php#L1110)
+- [src/mt-add-to-cart.php:1115](https://github.com/joedolson/my-tickets/blob/master/src/mt-add-to-cart.php#L1115)
 ```php
 apply_filters( 'mt_ticket_handling_notice', sprintf( $handling_string, $money_formatted ), $options['mt_ticket_handling'] )
 ```

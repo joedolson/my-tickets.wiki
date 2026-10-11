@@ -24,7 +24,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-add-to-cart.php:1354](https://github.com/joedolson/my-tickets/blob/master/src/mt-add-to-cart.php#L1354)
+- [src/mt-add-to-cart.php:1359](https://github.com/joedolson/my-tickets/blob/master/src/mt-add-to-cart.php#L1359)
 ```php
 apply_filters( 'mt_get_message_text', "<div class='$context $type mt-message'><p>$return</p></div>", $context, $type )
 ```

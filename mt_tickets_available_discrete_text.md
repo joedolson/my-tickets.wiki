@@ -9,13 +9,14 @@ add_filter(
     function(
         string $default_text,
         int $remaining,
-        int $tickets
+        int $tickets,
+        bool $type_sales_closed
     ) {
         // Your code here.
         return $default_text;
     },
     10,
-    3
+    4
 );
 ```
 
@@ -24,6 +25,7 @@ add_filter(
 - *`string`* `$default_text` Original available tickets text.
 - *`int`* `$remaining` Number of tickets remaining.
 - *`int`* `$tickets` Number of tickets available.
+- *`bool`* `$type_sales_closed` Whether ticket sales are closed.
 
 ## Returns
 
@@ -31,14 +33,15 @@ add_filter(
 
 ## Files
 
-- [src/mt-add-to-cart.php:744](https://github.com/joedolson/my-tickets/blob/master/src/mt-add-to-cart.php#L744)
+- [src/mt-add-to-cart.php:747](https://github.com/joedolson/my-tickets/blob/master/src/mt-add-to-cart.php#L747)
 ```php
 apply_filters(
 					'mt_tickets_available_discrete_text',
 					// Translators: 1) opening span; 2) number remaining as integer, 3) closing span tag.
 					__( '%1$s %2$s available%3$s', 'my-tickets' ),
 					$remaining,
-					$tickets
+					$tickets,
+					$type_sales_closed
 				)
 ```
 

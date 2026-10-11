@@ -27,7 +27,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-add-to-cart.php:1011](https://github.com/joedolson/my-tickets/blob/master/src/mt-add-to-cart.php#L1011)
+- [src/mt-add-to-cart.php:1016](https://github.com/joedolson/my-tickets/blob/master/src/mt-add-to-cart.php#L1016)
 ```php
 apply_filters( 'mt_tickets_still_remaining_text', $remaining_string, $tickets_remaining, $event_id )
 ```
