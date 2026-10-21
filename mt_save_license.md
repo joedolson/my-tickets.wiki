@@ -25,7 +25,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-settings.php:530](https://github.com/joedolson/my-tickets/blob/master/src/mt-settings.php#L530)
+- [src/mt-settings.php:542](https://github.com/joedolson/my-tickets/blob/master/src/mt-settings.php#L542)
 ```php
 apply_filters( 'mt_save_license', '', $_POST )
 ```

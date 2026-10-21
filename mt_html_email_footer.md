@@ -7,11 +7,11 @@ Filter the footer used for HTML email messages.
 add_filter(
    'mt_html_email_footer',
     function(
-        string $header,
+        string $footer,
         array $data
     ) {
         // Your code here.
-        return $header;
+        return $footer;
     },
     10,
     2
@@ -20,7 +20,7 @@ add_filter(
 
 ## Parameters
 
-- *`string`* `$header` HTML footer content.
+- *`string`* `$footer` HTML footer content.
 - *`array`* `$data` Email data array.
 
 ## Returns
@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-notifications.php:708](https://github.com/joedolson/my-tickets/blob/master/src/mt-notifications.php#L708)
+- [src/mt-notifications.php:747](https://github.com/joedolson/my-tickets/blob/master/src/mt-notifications.php#L747)
 ```php
 apply_filters( 'mt_html_email_footer', $footer, $data )
 ```

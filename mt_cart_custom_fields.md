@@ -1,5 +1,5 @@
 
-Filter cart custom fields when generating the shopping cart.
+Filter cart custom fields when generating template tags.
 
 ## Auto-generated Example
 
@@ -8,8 +8,8 @@ add_filter(
    'mt_cart_custom_fields',
     function(
         array $fields,
-        array $cart,
-        string $gateway
+        array $empty,
+        string $context
     ) {
         // Your code here.
         return $fields;
@@ -22,19 +22,23 @@ add_filter(
 ## Parameters
 
 - *`array`* `$fields` Array of defined custom fields. Initialized as empty array.
-- *`array`* `$cart` Shopping cart contents.
-- *`string`* `$gateway` Gateway in use.
+- *`array`* `$empty` Empty array; not used in this context.
+- *`string`* `$context` Rendering context.
+
+## Returns
+
+`array` 
 
 ## Files
-
-- [src/mt-settings.php:448](https://github.com/joedolson/my-tickets/blob/master/src/mt-settings.php#L448)
-```php
-apply_filters( 'mt_cart_custom_fields', array(), array(), 'tags' )
-```
 
 - [src/mt-cart.php:850](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L850)
 ```php
 apply_filters( 'mt_cart_custom_fields', array(), $cart, $gateway )
+```
+
+- [src/mt-settings.php:460](https://github.com/joedolson/my-tickets/blob/master/src/mt-settings.php#L460)
+```php
+apply_filters( 'mt_cart_custom_fields', array(), array(), 'tags' )
 ```
 
 
