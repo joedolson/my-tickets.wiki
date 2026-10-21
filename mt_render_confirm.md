@@ -22,7 +22,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-cart.php:397](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L397)
+- [src/mt-cart.php:414](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L414)
 ```php
 apply_filters( 'mt_render_confirm', $confirm, $field )
 ```

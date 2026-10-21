@@ -79,6 +79,7 @@
 
 ## mt-cart.php
 
+- [`mt_address_legend`](mt_address_legend) Filter the legend text for the shipping address fieldset.
 - [`mt_apply_total_discount`](mt_apply_total_discount)
 - [`mt_cart_custom_confirmations`](mt_cart_custom_confirmations) Filter cart custom field confirmations when generating the payment confirmation screen.
 - [`mt_cart_custom_fields`](mt_cart_custom_fields) Filter cart custom fields when generating template tags.
@@ -117,6 +118,7 @@
 - [`mt_shipping_countries`](mt_shipping_countries) Filter the available array of countries for shipping addresses.
 - [`mt_shipping_fields`](mt_shipping_fields)
 - [`mt_show_in_cart_fields`](mt_show_in_cart_fields) Show custom fields associated with individual cart items.
+- [`mt_show_shipping_address`](mt_show_shipping_address) Filter whether to show the shipping address fields, ignoring other settings.
 - [`mt_submit_button_text`](mt_submit_button_text) Filter the submit button text.
 - [`mt_ticket_sales_closed`](mt_ticket_sales_closed) Executed an action when ticket sales are transitioned from open to closed.
 - [`mt_ticket_type_close_sales`](mt_ticket_type_close_sales) Executed an action when ticket sales are transitioned from open to closed for a specific ticket type.

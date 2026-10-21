@@ -32,7 +32,7 @@ add_action(
 
 ## Files
 
-- [src/mt-notifications.php:635](https://github.com/joedolson/my-tickets/blob/master/src/mt-notifications.php#L635)
+- [src/mt-notifications.php:636](https://github.com/joedolson/my-tickets/blob/master/src/mt-notifications.php#L636)
 ```php
 do_action( 'mt_admin_email_sent', $data, $email, $status, $details, $error, $resending )
 ```

@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-settings.php:791](https://github.com/joedolson/my-tickets/blob/master/src/mt-settings.php#L791)
+- [src/mt-settings.php:793](https://github.com/joedolson/my-tickets/blob/master/src/mt-settings.php#L793)
 ```php
 apply_filters( 'mt_datepicker_html', $output, $args )
 ```

@@ -16,7 +16,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-cart.php:1145](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L1145)
+- [src/mt-cart.php:1162](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L1162)
 ```php
 apply_filters( 'mt_include_update_column', true )
 ```

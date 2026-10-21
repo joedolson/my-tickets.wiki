@@ -31,12 +31,12 @@ add_filter(
 
 ## Files
 
-- [src/mt-cart.php:850](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L850)
+- [src/mt-cart.php:867](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L867)
 ```php
 apply_filters( 'mt_cart_custom_fields', array(), $cart, $gateway )
 ```
 
-- [src/mt-settings.php:460](https://github.com/joedolson/my-tickets/blob/master/src/mt-settings.php#L460)
+- [src/mt-settings.php:462](https://github.com/joedolson/my-tickets/blob/master/src/mt-settings.php#L462)
 ```php
 apply_filters( 'mt_cart_custom_fields', array(), array(), 'tags' )
 ```

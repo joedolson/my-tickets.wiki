@@ -25,7 +25,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-cart.php:888](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L888)
+- [src/mt-cart.php:905](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L905)
 ```php
 apply_filters( 'mt_cart_ticket_total_text', __( 'Ticket Total:', 'my-tickets' ), $current_gate )
 ```

@@ -19,7 +19,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-cart.php:1098](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L1098)
+- [src/mt-cart.php:1115](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L1115)
 ```php
 apply_filters( 'mt_max_sale_per_event', false )
 ```

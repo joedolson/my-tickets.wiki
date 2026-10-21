@@ -22,7 +22,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-cart.php:800](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L800)
+- [src/mt-cart.php:817](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L817)
 ```php
 apply_filters( 'mt_generate_cart_total', mt_total_cart( $cart ), $cart )
 ```

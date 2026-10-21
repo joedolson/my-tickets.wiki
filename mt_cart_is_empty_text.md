@@ -19,12 +19,12 @@ add_filter(
 
 ## Files
 
-- [src/mt-cart.php:953](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L953)
+- [src/mt-cart.php:970](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L970)
 ```php
 apply_filters( 'mt_cart_is_empty_text', "<p class='cart-empty'>" . __( 'Your cart is currently empty.', 'my-tickets' ) . '</p>' )
 ```
 
-- [src/mt-cart.php:1301](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L1301)
+- [src/mt-cart.php:1318](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L1318)
 ```php
 apply_filters( 'mt_cart_is_empty_text', "<p class='cart-empty'>" . __( 'Your cart is currently empty.', 'my-tickets' ) . '</p>' )
 ```

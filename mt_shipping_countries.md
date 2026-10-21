@@ -25,7 +25,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-cart.php:674](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L674)
+- [src/mt-cart.php:691](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L691)
 ```php
 apply_filters( 'mt_shipping_countries', $countries, $country )
 ```
