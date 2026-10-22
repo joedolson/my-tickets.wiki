@@ -117,6 +117,7 @@
 - [`mt_return_link`](mt_return_link)
 - [`mt_shipping_countries`](mt_shipping_countries) Filter the available array of countries for shipping addresses.
 - [`mt_shipping_fields`](mt_shipping_fields)
+- [`mt_shipping_note`](mt_shipping_note) Filter the shipping note text.
 - [`mt_show_in_cart_fields`](mt_show_in_cart_fields) Show custom fields associated with individual cart items.
 - [`mt_show_shipping_address`](mt_show_shipping_address) Filter whether to show the shipping address fields, ignoring other settings.
 - [`mt_submit_button_text`](mt_submit_button_text) Filter the submit button text.
