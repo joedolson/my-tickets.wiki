@@ -31,7 +31,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-cart.php:882](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L882)
+- [src/mt-cart.php:881](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L881)
 ```php
 apply_filters( 'mt_cart_custom_fields', array(), $cart, $gateway )
 ```

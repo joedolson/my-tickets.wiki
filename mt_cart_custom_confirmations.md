@@ -31,7 +31,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-cart.php:1315](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L1315)
+- [src/mt-cart.php:1314](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L1314)
 ```php
 apply_filters( 'mt_cart_custom_confirmations', array(), $cart, $mt_gateway )
 ```

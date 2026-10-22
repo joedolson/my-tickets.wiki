@@ -29,12 +29,12 @@ add_filter(
 
 ## Files
 
-- [src/mt-cart.php:854](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L854)
+- [src/mt-cart.php:853](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L853)
 ```php
 apply_filters( 'mt_submit_button_text', $text, $current_gate )
 ```
 
-- [src/mt-cart.php:901](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L901)
+- [src/mt-cart.php:900](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L900)
 ```php
 apply_filters( 'mt_submit_button_text', $text, $current_gate )
 ```
