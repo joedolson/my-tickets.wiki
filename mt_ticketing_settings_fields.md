@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-ticketing-settings.php:148](https://github.com/joedolson/my-tickets/blob/master/src/mt-ticketing-settings.php#L148)
+- [src/mt-ticketing-settings.php:152](https://github.com/joedolson/my-tickets/blob/master/src/mt-ticketing-settings.php#L152)
 ```php
 apply_filters( 'mt_ticketing_settings_fields', '', $options )
 ```

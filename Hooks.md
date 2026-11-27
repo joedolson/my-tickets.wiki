@@ -277,8 +277,8 @@
 
 ## receipt.php
 
-- [`mt_custom_receipt`](mt_custom_receipt)
+- [`mt_custom_receipt`](mt_custom_receipt) Filter for adding custom content to the receipt.
 
 ## tickets.php
 
-- [`mt_custom_ticket`](mt_custom_ticket)
+- [`mt_custom_ticket`](mt_custom_ticket) Filter for adding custom content to the ticket.

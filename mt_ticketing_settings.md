@@ -25,7 +25,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-ticketing-settings.php:96](https://github.com/joedolson/my-tickets/blob/master/src/mt-ticketing-settings.php#L96)
+- [src/mt-ticketing-settings.php:93](https://github.com/joedolson/my-tickets/blob/master/src/mt-ticketing-settings.php#L93)
 ```php
 apply_filters( 'mt_ticketing_settings', $settings, $_POST )
 ```

@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [src/my-tickets.php:1106](https://github.com/joedolson/my-tickets/blob/master/src/my-tickets.php#L1106)
+- [src/my-tickets.php:1157](https://github.com/joedolson/my-tickets/blob/master/src/my-tickets.php#L1157)
 ```php
 apply_filters( 'mt_money_format_spacer', $space, $price )
 ```

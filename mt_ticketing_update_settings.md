@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-ticketing-settings.php:109](https://github.com/joedolson/my-tickets/blob/master/src/mt-ticketing-settings.php#L109)
+- [src/mt-ticketing-settings.php:106](https://github.com/joedolson/my-tickets/blob/master/src/mt-ticketing-settings.php#L106)
 ```php
 apply_filters( 'mt_ticketing_update_settings', '', $post )
 ```

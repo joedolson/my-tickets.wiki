@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [src/my-tickets.php:375](https://github.com/joedolson/my-tickets/blob/master/src/my-tickets.php#L375)
+- [src/my-tickets.php:426](https://github.com/joedolson/my-tickets/blob/master/src/my-tickets.php#L426)
 ```php
 apply_filters( 'mt_registration_permissions', 'manage_options' )
 ```
