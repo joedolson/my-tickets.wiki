@@ -36,7 +36,7 @@ add_filter(
 apply_filters( 'mt_cart_custom_fields', array(), $cart, $gateway )
 ```
 
-- [src/mt-settings.php:463](https://github.com/joedolson/my-tickets/blob/master/src/mt-settings.php#L463)
+- [src/mt-settings.php:472](https://github.com/joedolson/my-tickets/blob/master/src/mt-settings.php#L472)
 ```php
 apply_filters( 'mt_cart_custom_fields', array(), array(), 'tags' )
 ```

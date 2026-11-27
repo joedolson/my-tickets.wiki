@@ -31,7 +31,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-reports.php:223](https://github.com/joedolson/my-tickets/blob/master/src/mt-reports.php#L223)
+- [src/mt-reports.php:224](https://github.com/joedolson/my-tickets/blob/master/src/mt-reports.php#L224)
 ```php
 apply_filters( 'mt_header_columns', $headers, $context, $type )
 ```

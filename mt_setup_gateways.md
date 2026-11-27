@@ -19,7 +19,7 @@ add_filter(
 
 ## Files
 
-- [src/my-tickets.php:604](https://github.com/joedolson/my-tickets/blob/master/src/my-tickets.php#L604)
+- [src/my-tickets.php:607](https://github.com/joedolson/my-tickets/blob/master/src/my-tickets.php#L607)
 ```php
 apply_filters( 'mt_setup_gateways', $gateways )
 ```

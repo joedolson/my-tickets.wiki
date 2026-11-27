@@ -26,7 +26,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-reports.php:1497](https://github.com/joedolson/my-tickets/blob/master/src/mt-reports.php#L1497)
+- [src/mt-reports.php:1510](https://github.com/joedolson/my-tickets/blob/master/src/mt-reports.php#L1510)
 ```php
 apply_filters( 'mt_opt_out_text', $opt_out, $opt_out_url, $event_id, 'bulk' )
 ```

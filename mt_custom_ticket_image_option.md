@@ -16,7 +16,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-ticketing-settings.php:235](https://github.com/joedolson/my-tickets/blob/master/src/mt-ticketing-settings.php#L235)
+- [src/mt-ticketing-settings.php:236](https://github.com/joedolson/my-tickets/blob/master/src/mt-ticketing-settings.php#L236)
 ```php
 apply_filters( 'mt_custom_ticket_image_option', '' )
 ```

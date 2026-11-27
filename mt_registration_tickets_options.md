@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-ticketing-settings.php:164](https://github.com/joedolson/my-tickets/blob/master/src/mt-ticketing-settings.php#L164)
+- [src/mt-ticketing-settings.php:165](https://github.com/joedolson/my-tickets/blob/master/src/mt-ticketing-settings.php#L165)
 ```php
 apply_filters(
 									'mt_registration_tickets_options',

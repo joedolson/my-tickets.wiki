@@ -1,14 +1,17 @@
+
+Filter the ticket purchase message settings fields.
+
 ## Auto-generated Example
 
 ```php
 add_filter(
    'mt_settings_fields',
     function(
-        string $value,
-        $options
+        string $fields,
+        array $options
     ) {
         // Your code here.
-        return $value;
+        return $fields;
     },
     10,
     2
@@ -17,12 +20,12 @@ add_filter(
 
 ## Parameters
 
-- *`string`* `$value`
-- `$options`
+- *`string`* `$fields` The HTML output of the settings fields.
+- *`array`* `$options` The current options array.
 
 ## Files
 
-- [src/mt-settings.php:321](https://github.com/joedolson/my-tickets/blob/master/src/mt-settings.php#L321)
+- [src/mt-settings.php:329](https://github.com/joedolson/my-tickets/blob/master/src/mt-settings.php#L329)
 ```php
 apply_filters( 'mt_settings_fields', '', $options )
 ```

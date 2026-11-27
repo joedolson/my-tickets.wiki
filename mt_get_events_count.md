@@ -31,7 +31,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-tickets.php:132](https://github.com/joedolson/my-tickets/blob/master/src/mt-tickets.php#L132)
+- [src/mt-tickets.php:133](https://github.com/joedolson/my-tickets/blob/master/src/mt-tickets.php#L133)
 ```php
 apply_filters( 'mt_get_events_count', 20, $atts, $content )
 ```

@@ -30,7 +30,7 @@ add_filter(
 apply_filters( 'mt_the_title', $event_title, $event )
 ```
 
-- [src/mt-reports.php:657](https://github.com/joedolson/my-tickets/blob/master/src/mt-reports.php#L657)
+- [src/mt-reports.php:668](https://github.com/joedolson/my-tickets/blob/master/src/mt-reports.php#L668)
 ```php
 apply_filters( 'mt_the_title', $post->post_title, $post )
 ```

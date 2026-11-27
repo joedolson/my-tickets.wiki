@@ -217,7 +217,7 @@
 - [`mt_display_tags`](mt_display_tags)
 - [`mt_license_fields`](mt_license_fields)
 - [`mt_save_license`](mt_save_license) Return messages when saving licenses for premium add-ons.
-- [`mt_settings_fields`](mt_settings_fields)
+- [`mt_settings_fields`](mt_settings_fields) Filter the ticket purchase message settings fields.
 - [`mt_status_types`](mt_status_types) Filter the status types for ticket notifications.
 - [`mt_update_settings`](mt_update_settings)
 
