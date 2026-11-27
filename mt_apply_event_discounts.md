@@ -24,7 +24,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-processing.php:265](https://github.com/joedolson/my-tickets/blob/master/src/mt-processing.php#L265)
+- [src/mt-processing.php:262](https://github.com/joedolson/my-tickets/blob/master/src/mt-processing.php#L262)
 ```php
 apply_filters( 'mt_apply_event_discounts', $discounted, $event_id, $payment_id )
 ```

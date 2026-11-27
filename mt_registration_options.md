@@ -31,7 +31,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-processing.php:729](https://github.com/joedolson/my-tickets/blob/master/src/mt-processing.php#L729)
+- [src/mt-processing.php:726](https://github.com/joedolson/my-tickets/blob/master/src/mt-processing.php#L726)
 ```php
 apply_filters( 'mt_registration_options', $registration_options, $post, $data )
 ```

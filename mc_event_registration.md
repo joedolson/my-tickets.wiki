@@ -26,7 +26,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-processing.php:142](https://github.com/joedolson/my-tickets/blob/master/src/mt-processing.php#L142)
+- [src/mt-processing.php:141](https://github.com/joedolson/my-tickets/blob/master/src/mt-processing.php#L141)
 ```php
 apply_filters( 'mc_event_registration', '', $post_id, $data, 'admin' )
 ```

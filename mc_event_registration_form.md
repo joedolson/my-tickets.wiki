@@ -35,7 +35,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-processing.php:442](https://github.com/joedolson/my-tickets/blob/master/src/mt-processing.php#L442)
+- [src/mt-processing.php:440](https://github.com/joedolson/my-tickets/blob/master/src/mt-processing.php#L440)
 ```php
 apply_filters( 'mc_event_registration_form', $form, $has_data, $data, $context, $original_form )
 ```

@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-templating.php:201](https://github.com/joedolson/my-tickets/blob/master/src/mt-templating.php#L201)
+- [src/mt-templating.php:203](https://github.com/joedolson/my-tickets/blob/master/src/mt-templating.php#L203)
 ```php
 apply_filters( 'mt_cart_purchase_date', '<span class="mt-cart-date">' . get_option( 'date_format' ) . '</span><span class="mt-date-separator">, </span><span class="mt-cart-time">' . get_option( 'time_format' ) . '</span>' )
 ```

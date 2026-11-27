@@ -22,7 +22,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-templating.php:1106](https://github.com/joedolson/my-tickets/blob/master/src/mt-templating.php#L1106)
+- [src/mt-templating.php:1109](https://github.com/joedolson/my-tickets/blob/master/src/mt-templating.php#L1109)
 ```php
 apply_filters( 'mt_ticket_validity_sale_date', __( '<strong>Purchased:</strong> %s', 'my-tickets' ), $event_data )
 ```

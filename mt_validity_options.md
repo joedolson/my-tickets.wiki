@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-processing.php:74](https://github.com/joedolson/my-tickets/blob/master/src/mt-processing.php#L74)
+- [src/mt-processing.php:73](https://github.com/joedolson/my-tickets/blob/master/src/mt-processing.php#L73)
 ```php
 apply_filters( 'mt_validity_options', $validity )
 ```

@@ -29,12 +29,12 @@ add_filter(
 
 ## Files
 
-- [src/mt-templating.php:817](https://github.com/joedolson/my-tickets/blob/master/src/mt-templating.php#L817)
+- [src/mt-templating.php:820](https://github.com/joedolson/my-tickets/blob/master/src/mt-templating.php#L820)
 ```php
 apply_filters( 'mt_qrcode_options', $qrcode, $ticket_id )
 ```
 
-- [src/mt-templating.php:866](https://github.com/joedolson/my-tickets/blob/master/src/mt-templating.php#L866)
+- [src/mt-templating.php:869](https://github.com/joedolson/my-tickets/blob/master/src/mt-templating.php#L869)
 ```php
 apply_filters( 'mt_qrcode_options', $qrcode, $receipt_id )
 ```

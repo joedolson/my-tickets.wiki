@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-reports.php:1504](https://github.com/joedolson/my-tickets/blob/master/src/mt-reports.php#L1504)
+- [src/mt-reports.php:1508](https://github.com/joedolson/my-tickets/blob/master/src/mt-reports.php#L1508)
 ```php
 apply_filters( 'mt_modify_email_body', $body, 'purchaser' )
 ```
