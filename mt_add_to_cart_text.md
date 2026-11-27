@@ -16,7 +16,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-add-to-cart.php:338](https://github.com/joedolson/my-tickets/blob/master/src/mt-add-to-cart.php#L338)
+- [src/mt-add-to-cart.php:336](https://github.com/joedolson/my-tickets/blob/master/src/mt-add-to-cart.php#L336)
 ```php
 apply_filters( 'mt_add_to_cart_text', __( 'Add to Cart', 'my-tickets' ) )
 ```

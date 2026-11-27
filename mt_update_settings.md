@@ -5,7 +5,7 @@ add_filter(
    'mt_update_settings',
     function(
         string $settings,
-        $_POST
+        $post
     ) {
         // Your code here.
         return $settings;
@@ -18,16 +18,16 @@ add_filter(
 ## Parameters
 
 - *`string`* `$settings` Other variable names: `$value`
-- `$_POST` Other variable names: `$post`
+- `$post`
 
 ## Files
 
-- [src/mt-settings.php:115](https://github.com/joedolson/my-tickets/blob/master/src/mt-settings.php#L115)
+- [src/mt-settings.php:112](https://github.com/joedolson/my-tickets/blob/master/src/mt-settings.php#L112)
 ```php
-apply_filters( 'mt_update_settings', $settings, $_POST )
+apply_filters( 'mt_update_settings', $settings, $post )
 ```
 
-- [src/mt-settings.php:118](https://github.com/joedolson/my-tickets/blob/master/src/mt-settings.php#L118)
+- [src/mt-settings.php:115](https://github.com/joedolson/my-tickets/blob/master/src/mt-settings.php#L115)
 ```php
 apply_filters( 'mt_update_settings', '', $post )
 ```

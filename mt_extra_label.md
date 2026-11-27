@@ -31,7 +31,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-add-to-cart.php:547](https://github.com/joedolson/my-tickets/blob/master/src/mt-add-to-cart.php#L547)
+- [src/mt-add-to-cart.php:545](https://github.com/joedolson/my-tickets/blob/master/src/mt-add-to-cart.php#L545)
 ```php
 apply_filters( 'mt_extra_label', $extra_label, $event_id, $type )
 ```

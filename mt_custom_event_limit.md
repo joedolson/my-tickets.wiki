@@ -31,7 +31,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-add-to-cart.php:1059](https://github.com/joedolson/my-tickets/blob/master/src/mt-add-to-cart.php#L1059)
+- [src/mt-add-to-cart.php:1053](https://github.com/joedolson/my-tickets/blob/master/src/mt-add-to-cart.php#L1053)
 ```php
 apply_filters( 'mt_custom_event_limit', $limit, $event_id, $remaining )
 ```

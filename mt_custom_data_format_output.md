@@ -4,12 +4,12 @@
 add_filter(
    'mt_custom_data_format_output',
     function(
-        "<p><strong>$event_title</strong>:<br />$field[title],
+        "<p><strong>$event_title</strong>:<br />$field[title] -,
         $payment_id,
         $name
     ) {
         // Your code here.
-        return />$field[title];
+        return -;
     },
     10,
     3
@@ -18,7 +18,7 @@ add_filter(
 
 ## Parameters
 
-- *`"<p><strong>$event_title</strong>:<br`* `/>$field[title]` - $display_value</p>"
+- *`"<p><strong>$event_title</strong>:<br />$field[title]`* `-` $display_value</p>"
 - `$payment_id`
 - `$name` Other variable names: `$custom_field`
 

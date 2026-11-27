@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [src/includes/data-utilities.php:452](https://github.com/joedolson/my-tickets/blob/master/src/includes/data-utilities.php#L452)
+- [src/includes/data-utilities.php:448](https://github.com/joedolson/my-tickets/blob/master/src/includes/data-utilities.php#L448)
 ```php
 apply_filters( 'mt_expiration_window', $return )
 ```

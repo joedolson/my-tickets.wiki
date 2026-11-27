@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-tickets.php:156](https://github.com/joedolson/my-tickets/blob/master/src/mt-tickets.php#L156)
+- [src/mt-tickets.php:154](https://github.com/joedolson/my-tickets/blob/master/src/mt-tickets.php#L154)
 ```php
 apply_filters( 'mt_get_ticket_ids_query', $args )
 ```

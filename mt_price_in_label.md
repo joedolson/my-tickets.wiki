@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-add-to-cart.php:798](https://github.com/joedolson/my-tickets/blob/master/src/mt-add-to-cart.php#L798)
+- [src/mt-add-to-cart.php:794](https://github.com/joedolson/my-tickets/blob/master/src/mt-add-to-cart.php#L794)
 ```php
 apply_filters( 'mt_price_in_label', false, $event_id )
 ```

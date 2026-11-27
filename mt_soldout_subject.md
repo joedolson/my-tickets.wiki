@@ -29,14 +29,14 @@ add_filter(
 
 ## Files
 
-- [src/mt-notifications.php:1035](https://github.com/joedolson/my-tickets/blob/master/src/mt-notifications.php#L1035)
+- [src/mt-notifications.php:1033](https://github.com/joedolson/my-tickets/blob/master/src/mt-notifications.php#L1033)
 ```php
 apply_filters(
 			'mt_soldout_subject',
 			sprintf(
 				// Translators: Name of event soldout.
 				__( '%s has sold out. Ticket sales are now closed.', 'my-tickets' ),
-				strip_tags( $title )
+				wp_strip_all_tags( $title )
 			),
 			$event
 		)

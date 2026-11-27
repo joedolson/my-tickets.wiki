@@ -31,7 +31,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-add-to-cart.php:1149](https://github.com/joedolson/my-tickets/blob/master/src/mt-add-to-cart.php#L1149)
+- [src/mt-add-to-cart.php:1143](https://github.com/joedolson/my-tickets/blob/master/src/mt-add-to-cart.php#L1143)
 ```php
 apply_filters( 'mt_handling_total', $handling, $original, $gateway )
 ```

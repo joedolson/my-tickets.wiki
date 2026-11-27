@@ -31,7 +31,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-add-to-cart.php:775](https://github.com/joedolson/my-tickets/blob/master/src/mt-add-to-cart.php#L775)
+- [src/mt-add-to-cart.php:771](https://github.com/joedolson/my-tickets/blob/master/src/mt-add-to-cart.php#L771)
 ```php
 apply_filters( 'mt_after_remaining_text', '', $event_id, $type, $tickets_remaining, $type_sales_closed )
 ```

@@ -6,7 +6,7 @@ add_filter(
     function(
         int $int,
         $cart,
-        string $offline
+        string $mt_gateway
     ) {
         // Your code here.
         return $int;
@@ -20,18 +20,18 @@ add_filter(
 
 - *`int`* `$int`
 - `$cart`
-- *`string`* `$offline` Other variable names: `$mt_gateway`
+- *`string`* `$mt_gateway` Other variable names: `$offline`
 
 ## Files
-
-- [src/gateways/offline.php:129](https://github.com/joedolson/my-tickets/blob/master/src/gateways/offline.php#L129)
-```php
-apply_filters( 'mt_custom_charges', 0, $cart, 'offline' )
-```
 
 - [src/mt-cart.php:1284](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L1284)
 ```php
 apply_filters( 'mt_custom_charges', 0, $cart, $mt_gateway )
+```
+
+- [src/gateways/offline.php:129](https://github.com/joedolson/my-tickets/blob/master/src/gateways/offline.php#L129)
+```php
+apply_filters( 'mt_custom_charges', 0, $cart, 'offline' )
 ```
 
 

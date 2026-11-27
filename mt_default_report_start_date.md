@@ -23,12 +23,12 @@ add_filter(
 
 ## Files
 
-- [src/mt-reports.php:1208](https://github.com/joedolson/my-tickets/blob/master/src/mt-reports.php#L1208)
+- [src/mt-reports.php:1204](https://github.com/joedolson/my-tickets/blob/master/src/mt-reports.php#L1204)
 ```php
 apply_filters( 'mt_default_report_start_date', '-1 week' )
 ```
 
-- [src/mt-reports.php:1234](https://github.com/joedolson/my-tickets/blob/master/src/mt-reports.php#L1234)
+- [src/mt-reports.php:1230](https://github.com/joedolson/my-tickets/blob/master/src/mt-reports.php#L1230)
 ```php
 apply_filters( 'mt_default_report_start_date', '-1 week' )
 ```

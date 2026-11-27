@@ -43,7 +43,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-add-to-cart.php:695](https://github.com/joedolson/my-tickets/blob/master/src/mt-add-to-cart.php#L695)
+- [src/mt-add-to-cart.php:691](https://github.com/joedolson/my-tickets/blob/master/src/mt-add-to-cart.php#L691)
 ```php
 apply_filters(
 				'mt_add_to_cart_input',
@@ -59,7 +59,7 @@ apply_filters(
 			)
 ```
 
-- [src/mt-add-to-cart.php:805](https://github.com/joedolson/my-tickets/blob/master/src/mt-add-to-cart.php#L805)
+- [src/mt-add-to-cart.php:801](https://github.com/joedolson/my-tickets/blob/master/src/mt-add-to-cart.php#L801)
 ```php
 apply_filters(
 				'mt_add_to_cart_input',

@@ -22,7 +22,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-settings.php:320](https://github.com/joedolson/my-tickets/blob/master/src/mt-settings.php#L320)
+- [src/mt-settings.php:318](https://github.com/joedolson/my-tickets/blob/master/src/mt-settings.php#L318)
 ```php
 apply_filters( 'mt_settings_fields', '', $options )
 ```

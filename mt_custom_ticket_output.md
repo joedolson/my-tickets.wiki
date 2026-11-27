@@ -24,7 +24,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-notifications.php:377](https://github.com/joedolson/my-tickets/blob/master/src/mt-notifications.php#L377)
+- [src/mt-notifications.php:375](https://github.com/joedolson/my-tickets/blob/master/src/mt-notifications.php#L375)
 ```php
 apply_filters( 'mt_custom_ticket_output', $ticket_output, $payment_id, $sep )
 ```

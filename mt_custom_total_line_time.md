@@ -24,7 +24,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-reports.php:1402](https://github.com/joedolson/my-tickets/blob/master/src/mt-reports.php#L1402)
+- [src/mt-reports.php:1398](https://github.com/joedolson/my-tickets/blob/master/src/mt-reports.php#L1398)
 ```php
 apply_filters( 'mt_custom_total_line_time', '', $start, $end )
 ```

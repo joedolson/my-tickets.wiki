@@ -23,24 +23,24 @@ add_filter(
 
 ## Files
 
+- [src/mt-reports.php:1504](https://github.com/joedolson/my-tickets/blob/master/src/mt-reports.php#L1504)
+```php
+apply_filters( 'mt_modify_email_body', $body, 'purchaser' )
+```
+
 - [src/mt-cpt.php:133](https://github.com/joedolson/my-tickets/blob/master/src/mt-cpt.php#L133)
 ```php
 apply_filters( 'mt_modify_email_body', $body )
 ```
 
-- [src/mt-notifications.php:666](https://github.com/joedolson/my-tickets/blob/master/src/mt-notifications.php#L666)
+- [src/mt-notifications.php:664](https://github.com/joedolson/my-tickets/blob/master/src/mt-notifications.php#L664)
 ```php
 apply_filters( 'mt_modify_email_body', $body, 'purchaser' )
 ```
 
-- [src/mt-notifications.php:1079](https://github.com/joedolson/my-tickets/blob/master/src/mt-notifications.php#L1079)
+- [src/mt-notifications.php:1077](https://github.com/joedolson/my-tickets/blob/master/src/mt-notifications.php#L1077)
 ```php
 apply_filters( 'mt_modify_email_body', $body, 'admin' )
-```
-
-- [src/mt-reports.php:1508](https://github.com/joedolson/my-tickets/blob/master/src/mt-reports.php#L1508)
-```php
-apply_filters( 'mt_modify_email_body', $body, 'purchaser' )
 ```
 
 
