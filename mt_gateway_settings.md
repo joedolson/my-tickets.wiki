@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-gateway-settings.php:56](https://github.com/joedolson/my-tickets/blob/master/src/mt-gateway-settings.php#L56)
+- [src/mt-gateway-settings.php:52](https://github.com/joedolson/my-tickets/blob/master/src/mt-gateway-settings.php#L52)
 ```php
 apply_filters( 'mt_gateway_settings', $settings, $post )
 ```

@@ -24,12 +24,12 @@ add_filter(
 
 ## Files
 
-- [src/mt-fields-api.php:348](https://github.com/joedolson/my-tickets/blob/master/src/mt-fields-api.php#L348)
+- [src/mt-fields-api.php:344](https://github.com/joedolson/my-tickets/blob/master/src/mt-fields-api.php#L344)
 ```php
 apply_filters( 'mt_custom_data_format_output', "<p><strong>$event_title</strong>:<br />$field[title] - $display_value</p>", $payment_id, $name )
 ```
 
-- [src/mt-fields-api.php:394](https://github.com/joedolson/my-tickets/blob/master/src/mt-fields-api.php#L394)
+- [src/mt-fields-api.php:390](https://github.com/joedolson/my-tickets/blob/master/src/mt-fields-api.php#L390)
 ```php
 apply_filters( 'mt_custom_data_format_output', "<p><strong>$event_title</strong>:<br />$field[title] - $display_value</p>", $payment_id, $custom_field )
 ```

@@ -31,12 +31,12 @@ add_filter(
 
 ## Files
 
-- [src/mt-fields-api.php:338](https://github.com/joedolson/my-tickets/blob/master/src/mt-fields-api.php#L338)
+- [src/mt-fields-api.php:334](https://github.com/joedolson/my-tickets/blob/master/src/mt-fields-api.php#L334)
 ```php
 apply_filters( 'mt_custom_display_field', '', $data, $name )
 ```
 
-- [src/mt-fields-api.php:384](https://github.com/joedolson/my-tickets/blob/master/src/mt-fields-api.php#L384)
+- [src/mt-fields-api.php:380](https://github.com/joedolson/my-tickets/blob/master/src/mt-fields-api.php#L380)
 ```php
 apply_filters( 'mt_custom_display_field', '', $data, $name )
 ```
