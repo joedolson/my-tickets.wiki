@@ -24,12 +24,12 @@ add_filter(
 
 ## Files
 
-- [src/mt-notifications.php:229](https://github.com/joedolson/my-tickets/blob/master/src/mt-notifications.php#L229)
+- [src/mt-notifications.php:227](https://github.com/joedolson/my-tickets/blob/master/src/mt-notifications.php#L227)
 ```php
 apply_filters( 'mt_purchased_tickets_format', '%1$s', $is_html, $event )
 ```
 
-- [src/mt-notifications.php:231](https://github.com/joedolson/my-tickets/blob/master/src/mt-notifications.php#L231)
+- [src/mt-notifications.php:229](https://github.com/joedolson/my-tickets/blob/master/src/mt-notifications.php#L229)
 ```php
 apply_filters( 'mt_purchased_tickets_format', '%1$s - %2$s @ %3$s', $is_html, $event )
 ```

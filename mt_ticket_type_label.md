@@ -16,7 +16,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-notifications.php:198](https://github.com/joedolson/my-tickets/blob/master/src/mt-notifications.php#L198)
+- [src/mt-notifications.php:196](https://github.com/joedolson/my-tickets/blob/master/src/mt-notifications.php#L196)
 ```php
 apply_filters( 'mt_ticket_type_label', ucfirst( str_replace( '-', ' ', $type ) ) )
 ```

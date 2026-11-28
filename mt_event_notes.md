@@ -24,7 +24,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-notifications.php:822](https://github.com/joedolson/my-tickets/blob/master/src/mt-notifications.php#L822)
+- [src/mt-notifications.php:820](https://github.com/joedolson/my-tickets/blob/master/src/mt-notifications.php#L820)
 ```php
 apply_filters( 'mt_event_notes', $notes, $payment_id, $event_id )
 ```
