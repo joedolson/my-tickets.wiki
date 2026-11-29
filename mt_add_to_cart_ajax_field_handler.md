@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-ajax.php:153](https://github.com/joedolson/my-tickets/blob/master/src/mt-ajax.php#L153)
+- [src/mt-ajax.php:150](https://github.com/joedolson/my-tickets/blob/master/src/mt-ajax.php#L150)
 ```php
 apply_filters( 'mt_add_to_cart_ajax_field_handler', $saved, $submit )
 ```

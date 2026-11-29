@@ -22,12 +22,12 @@ add_filter(
 
 ## Files
 
-- [src/gateways/offline.php:107](https://github.com/joedolson/my-tickets/blob/master/src/gateways/offline.php#L107)
+- [src/gateways/offline.php:91](https://github.com/joedolson/my-tickets/blob/master/src/gateways/offline.php#L91)
 ```php
 apply_filters( 'mt_gateway_button_text', __( 'Complete Reservation', 'my-tickets' ), $gateway )
 ```
 
-- [src/gateways/paypal.php:286](https://github.com/joedolson/my-tickets/blob/master/src/gateways/paypal.php#L286)
+- [src/gateways/paypal.php:265](https://github.com/joedolson/my-tickets/blob/master/src/gateways/paypal.php#L265)
 ```php
 apply_filters( 'mt_gateway_button_text', __( 'Make Payment through PayPal', 'my-tickets' ), $gateway )
 ```

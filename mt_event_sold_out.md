@@ -23,7 +23,7 @@ add_action(
 
 ## Files
 
-- [src/mt-add-to-cart.php:407](https://github.com/joedolson/my-tickets/blob/master/src/mt-add-to-cart.php#L407)
+- [src/mt-add-to-cart.php:406](https://github.com/joedolson/my-tickets/blob/master/src/mt-add-to-cart.php#L406)
 ```php
 do_action( 'mt_event_sold_out', $event_id, $registration, 'soldout' )
 ```

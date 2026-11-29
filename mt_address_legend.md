@@ -27,7 +27,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-cart.php:306](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L306)
+- [src/mt-cart.php:328](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L328)
 ```php
 apply_filters( 'mt_address_legend', __( 'Shipping Address', 'my-tickets' ), $show_shipping, $context )
 ```

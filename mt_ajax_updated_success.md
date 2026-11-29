@@ -16,7 +16,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-ajax.php:162](https://github.com/joedolson/my-tickets/blob/master/src/mt-ajax.php#L162)
+- [src/mt-ajax.php:159](https://github.com/joedolson/my-tickets/blob/master/src/mt-ajax.php#L159)
 ```php
 apply_filters( 'mt_ajax_updated_success', $message . $append )
 ```

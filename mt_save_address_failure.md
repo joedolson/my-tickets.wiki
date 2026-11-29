@@ -16,7 +16,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-ajax.php:186](https://github.com/joedolson/my-tickets/blob/master/src/mt-ajax.php#L186)
+- [src/mt-ajax.php:183](https://github.com/joedolson/my-tickets/blob/master/src/mt-ajax.php#L183)
 ```php
 apply_filters( 'mt_save_address_failure', __( 'Address not updated.', 'my-tickets' ) )
 ```

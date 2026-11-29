@@ -22,7 +22,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-cart.php:217](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L217)
+- [src/mt-cart.php:225](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L225)
 ```php
 apply_filters( 'mt_ticketing_availability', $options['mt_ticketing'], $types )
 ```

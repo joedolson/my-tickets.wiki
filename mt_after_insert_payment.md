@@ -24,7 +24,7 @@ add_action(
 
 ## Files
 
-- [src/mt-cart-handler.php:109](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart-handler.php#L109)
+- [src/mt-cart-handler.php:108](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart-handler.php#L108)
 ```php
 do_action( 'mt_after_insert_payment', $payment_id, $post )
 ```

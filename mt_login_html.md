@@ -16,7 +16,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-cart.php:181](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L181)
+- [src/mt-cart.php:189](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L189)
 ```php
 apply_filters( 'mt_login_html', "<a href='" . wp_login_url() . "'>" . __( 'Log in', 'my-tickets' ) . '</a>' )
 ```

@@ -24,12 +24,12 @@ add_filter(
 
 ## Files
 
-- [src/mt-cart.php:1284](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L1284)
+- [src/mt-cart.php:1294](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L1294)
 ```php
 apply_filters( 'mt_custom_charges', 0, $cart, $mt_gateway )
 ```
 
-- [src/gateways/offline.php:129](https://github.com/joedolson/my-tickets/blob/master/src/gateways/offline.php#L129)
+- [src/gateways/offline.php:113](https://github.com/joedolson/my-tickets/blob/master/src/gateways/offline.php#L113)
 ```php
 apply_filters( 'mt_custom_charges', 0, $cart, 'offline' )
 ```

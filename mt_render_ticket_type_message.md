@@ -22,7 +22,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-cart.php:258](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L258)
+- [src/mt-cart.php:266](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L266)
 ```php
 apply_filters( 'mt_render_ticket_type_message', "<p class='ticket-type-message'>" . $return . '</p>', $type )
 ```

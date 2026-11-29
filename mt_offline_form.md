@@ -24,7 +24,7 @@ add_filter(
 
 ## Files
 
-- [src/gateways/offline.php:108](https://github.com/joedolson/my-tickets/blob/master/src/gateways/offline.php#L108)
+- [src/gateways/offline.php:92](https://github.com/joedolson/my-tickets/blob/master/src/gateways/offline.php#L92)
 ```php
 apply_filters( 'mt_offline_form', '', $gateway, $args )
 ```

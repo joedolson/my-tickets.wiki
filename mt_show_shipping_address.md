@@ -19,7 +19,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-cart.php:295](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L295)
+- [src/mt-cart.php:319](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L319)
 ```php
 apply_filters( 'mt_show_shipping_address', false )
 ```

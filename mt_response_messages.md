@@ -27,7 +27,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-cart.php:93](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L93)
+- [src/mt-cart.php:101](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L101)
 ```php
 apply_filters( 'mt_response_messages', $message, $response_code, $payment_id )
 ```
