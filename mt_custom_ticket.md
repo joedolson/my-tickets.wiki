@@ -27,12 +27,12 @@ add_filter(
 
 ## Files
 
-- [src/templates/tickets.php:332](https://github.com/joedolson/my-tickets/blob/master/src/templates/tickets.php#L332)
+- [src/templates/tickets.php:335](https://github.com/joedolson/my-tickets/blob/master/src/templates/tickets.php#L335)
 ```php
 apply_filters( 'mt_custom_ticket', '', mt_get_ticket_id(), mt_get_ticket_method() )
 ```
 
-- [src/templates/bulk-tickets.php:358](https://github.com/joedolson/my-tickets/blob/master/src/templates/bulk-tickets.php#L358)
+- [src/templates/bulk-tickets.php:361](https://github.com/joedolson/my-tickets/blob/master/src/templates/bulk-tickets.php#L361)
 ```php
 apply_filters( 'mt_custom_ticket', '', $ticket_id, mt_get_ticket_method( $ticket_id ) )
 ```

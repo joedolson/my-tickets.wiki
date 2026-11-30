@@ -16,7 +16,7 @@ add_action(
 do_action( 'mt_cart_is_empty' )
 ```
 
-- [src/mt-cart.php:1346](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L1346)
+- [src/mt-cart.php:1350](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L1350)
 ```php
 do_action( 'mt_cart_is_empty' )
 ```

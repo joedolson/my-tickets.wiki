@@ -25,7 +25,7 @@ add_filter(
 
 ## Files
 
-- [src/templates/receipt.php:174](https://github.com/joedolson/my-tickets/blob/master/src/templates/receipt.php#L174)
+- [src/templates/receipt.php:177](https://github.com/joedolson/my-tickets/blob/master/src/templates/receipt.php#L177)
 ```php
 apply_filters( 'mt_custom_receipt', '', mt_get_receipt_id() )
 ```
