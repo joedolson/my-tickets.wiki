@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-add-to-cart.php:317](https://github.com/joedolson/my-tickets/blob/master/src/mt-add-to-cart.php#L317)
+- [src/mt-add-to-cart.php:316](https://github.com/joedolson/my-tickets/blob/master/src/mt-add-to-cart.php#L316)
 ```php
 apply_filters( 'mt_add_to_cart_fields', '', $event_id )
 ```

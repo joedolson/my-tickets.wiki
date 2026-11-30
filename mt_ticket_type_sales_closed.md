@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-add-to-cart.php:606](https://github.com/joedolson/my-tickets/blob/master/src/mt-add-to-cart.php#L606)
+- [src/mt-add-to-cart.php:605](https://github.com/joedolson/my-tickets/blob/master/src/mt-add-to-cart.php#L605)
 ```php
 apply_filters( 'mt_ticket_type_sales_closed', $show_closed, $event_id )
 ```

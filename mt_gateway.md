@@ -24,7 +24,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-cart.php:1334](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L1334)
+- [src/mt-cart.php:1340](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L1340)
 ```php
 apply_filters( 'mt_gateway', '', $mt_gateway, $args )
 ```

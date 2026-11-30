@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-cart-handler.php:478](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart-handler.php#L478)
+- [src/mt-cart-handler.php:474](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart-handler.php#L474)
 ```php
 apply_filters( 'mt_release_db_lock', $released, $lock_name )
 ```

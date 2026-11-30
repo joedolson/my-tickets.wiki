@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-add-to-cart.php:585](https://github.com/joedolson/my-tickets/blob/master/src/mt-add-to-cart.php#L585)
+- [src/mt-add-to-cart.php:584](https://github.com/joedolson/my-tickets/blob/master/src/mt-add-to-cart.php#L584)
 ```php
 apply_filters( 'mt_cart_default_value', '0', $type )
 ```

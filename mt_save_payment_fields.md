@@ -26,12 +26,12 @@ add_action(
 
 ## Files
 
-- [src/mt-cart-handler.php:160](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart-handler.php#L160)
+- [src/mt-cart-handler.php:158](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart-handler.php#L158)
 ```php
 do_action( 'mt_save_payment_fields', $payment_id, $post, $purchased )
 ```
 
-- [src/mt-cpt.php:733](https://github.com/joedolson/my-tickets/blob/master/src/mt-cpt.php#L733)
+- [src/mt-cpt.php:719](https://github.com/joedolson/my-tickets/blob/master/src/mt-cpt.php#L719)
 ```php
 do_action( 'mt_save_payment_fields', $id, $_POST, $purchased )
 ```

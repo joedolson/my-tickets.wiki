@@ -25,7 +25,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-cpt.php:376](https://github.com/joedolson/my-tickets/blob/master/src/mt-cpt.php#L376)
+- [src/mt-cpt.php:363](https://github.com/joedolson/my-tickets/blob/master/src/mt-cpt.php#L363)
 ```php
 apply_filters( 'mt_show_in_payment_fields', '', $post_id )
 ```

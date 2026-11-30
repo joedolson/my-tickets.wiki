@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-add-to-cart.php:432](https://github.com/joedolson/my-tickets/blob/master/src/mt-add-to-cart.php#L432)
+- [src/mt-add-to-cart.php:431](https://github.com/joedolson/my-tickets/blob/master/src/mt-add-to-cart.php#L431)
 ```php
 apply_filters( 'mt_cart_date_format', get_option( 'date_format' ) )
 ```

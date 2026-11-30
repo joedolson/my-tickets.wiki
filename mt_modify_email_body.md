@@ -28,7 +28,7 @@ add_filter(
 apply_filters( 'mt_modify_email_body', $body, 'purchaser' )
 ```
 
-- [src/mt-cpt.php:133](https://github.com/joedolson/my-tickets/blob/master/src/mt-cpt.php#L133)
+- [src/mt-cpt.php:118](https://github.com/joedolson/my-tickets/blob/master/src/mt-cpt.php#L118)
 ```php
 apply_filters( 'mt_modify_email_body', $body )
 ```

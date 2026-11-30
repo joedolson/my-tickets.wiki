@@ -22,7 +22,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-cart.php:1302](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L1302)
+- [src/mt-cart.php:1308](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L1308)
 ```php
 apply_filters( 'mt_cart_total_text', __( 'Total:', 'my-tickets' ), $mt_gateway )
 ```

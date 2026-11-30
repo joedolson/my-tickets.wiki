@@ -24,7 +24,7 @@ add_filter(
 
 ## Files
 
-- [src/gateways/paypal.php:266](https://github.com/joedolson/my-tickets/blob/master/src/gateways/paypal.php#L266)
+- [src/gateways/paypal.php:268](https://github.com/joedolson/my-tickets/blob/master/src/gateways/paypal.php#L268)
 ```php
 apply_filters( 'mt_paypal_form', '', $gateway, $args )
 ```

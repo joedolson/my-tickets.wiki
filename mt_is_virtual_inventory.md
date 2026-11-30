@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-cart-handler.php:350](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart-handler.php#L350)
+- [src/mt-cart-handler.php:346](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart-handler.php#L346)
 ```php
 apply_filters( 'mt_is_virtual_inventory', $options['mt_inventory'], $event_id )
 ```
