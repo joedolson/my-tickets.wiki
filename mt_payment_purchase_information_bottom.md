@@ -25,7 +25,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-cpt.php:380](https://github.com/joedolson/my-tickets/blob/master/src/mt-cpt.php#L380)
+- [src/mt-cpt.php:382](https://github.com/joedolson/my-tickets/blob/master/src/mt-cpt.php#L382)
 ```php
 apply_filters( 'mt_payment_purchase_information_bottom', '', $post_id )
 ```
