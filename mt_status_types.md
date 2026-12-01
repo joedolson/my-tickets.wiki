@@ -19,7 +19,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-settings.php:363](https://github.com/joedolson/my-tickets/blob/master/src/mt-settings.php#L363)
+- [src/mt-settings.php:387](https://github.com/joedolson/my-tickets/blob/master/src/mt-settings.php#L387)
 ```php
 apply_filters( 'mt_status_types', $status_types )
 ```

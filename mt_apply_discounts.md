@@ -24,7 +24,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-cart-handler.php:842](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart-handler.php#L842)
+- [src/mt-cart-handler.php:841](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart-handler.php#L841)
 ```php
 apply_filters( 'mt_apply_discounts', $total, $purchased, $payment_id )
 ```
