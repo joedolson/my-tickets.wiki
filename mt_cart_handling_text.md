@@ -22,7 +22,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-cart.php:881](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L881)
+- [src/mt-cart.php:889](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L889)
 ```php
 apply_filters( 'mt_cart_handling_text', sprintf( __( 'A handling fee of %s will be applied to this purchase.', 'my-tickets' ), $handling ), $current_gate )
 ```

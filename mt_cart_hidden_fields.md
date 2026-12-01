@@ -16,7 +16,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-cart.php:937](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L937)
+- [src/mt-cart.php:945](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L945)
 ```php
 apply_filters( 'mt_cart_hidden_fields', '' )
 ```

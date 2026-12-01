@@ -32,7 +32,6 @@
 - [`mt_extra_label`](mt_extra_label) Add additional labeling appended to ticket type information.
 - [`mt_get_message_text`](mt_get_message_text)
 - [`mt_handling_total`](mt_handling_total) Filter the handling ticket based on gateway selected.
-- [`mt_max_sale_per_event`](mt_max_sale_per_event) Filter maximum sale per event. Limits number of tickets that can be purchased at a time.
 - [`mt_price_in_label`](mt_price_in_label) Filter whether the price should be shown in the label or as an aria-described field after the input.
 - [`mt_sales_closed`](mt_sales_closed)
 - [`mt_show_form_when_soldout`](mt_show_form_when_soldout) Filter to set whether the 'add to cart' form should be visible when the engagement is sold out.
@@ -71,6 +70,7 @@
 - [`mt_handle_custom_cart_data`](mt_handle_custom_cart_data)
 - [`mt_is_virtual_inventory`](mt_is_virtual_inventory) Filter whether a particular event uses virtual inventory. Return 'virtual' to use the virtual inventory, 'actual' to use completed purchases only.
 - [`mt_release_db_lock`](mt_release_db_lock) Filter the result of a database advisory lock release.
+- [`mt_save_payment_fields`](mt_save_payment_fields) Action run when payment is saved.
 - [`mt_virtual_inventory`](mt_virtual_inventory) Filter the virtual inventory array.
 
 ## mt-cart.php
@@ -102,6 +102,7 @@
 - [`mt_invite_login_or_register`](mt_invite_login_or_register)
 - [`mt_link_title`](mt_link_title) Filter the title used in the My Tickets shopping cart for an event.
 - [`mt_login_html`](mt_login_html)
+- [`mt_max_sale_per_event`](mt_max_sale_per_event) Filter maximum sale per event. Limits number of tickets that can be purchased at a time.
 - [`mt_no_multiple_registration`](mt_no_multiple_registration)
 - [`mt_payment_form_args`](mt_payment_form_args)
 - [`mt_purchase_completed`](mt_purchase_completed) Purchase is now completed.
@@ -128,8 +129,6 @@
 - [`mt_format_transaction`](mt_format_transaction)
 - [`mt_payment_purchase_information_bottom`](mt_payment_purchase_information_bottom) Append data at the bottom of the payment information sidebar.
 - [`mt_payment_purchase_information_top`](mt_payment_purchase_information_top) Append data at the top of the payment information sidebar.
-- [`mt_registration_tickets_options`](mt_registration_tickets_options) Filter ticketing options available.
-- [`mt_save_payment_fields`](mt_save_payment_fields) Action run when payment is saved.
 - [`mt_show_in_payment_fields`](mt_show_in_payment_fields) Append custom field data at end of the payment information sidebar, inside the 'Custom Field Data' section.
 
 ## mt-fields-api.php
@@ -246,6 +245,7 @@
 ## mt-ticketing-settings.php
 
 - [`mt_custom_ticket_image_option`](mt_custom_ticket_image_option)
+- [`mt_registration_tickets_options`](mt_registration_tickets_options) Filter ticketing options available.
 - [`mt_ticketing_settings`](mt_ticketing_settings) Filter settings array before saving option.
 - [`mt_ticketing_settings_fields`](mt_ticketing_settings_fields) Insert additional settings fields at top of global ticketing options.
 - [`mt_ticketing_update_settings`](mt_ticketing_update_settings) Filter updated settings messages appended to the 'My Tickets: Ticketing Defaults saved' message.
@@ -267,11 +267,11 @@
 
 ## offline.php
 
+- [`mt_gateway_button_text`](mt_gateway_button_text)
 - [`mt_offline_form`](mt_offline_form)
 
 ## paypal.php
 
-- [`mt_gateway_button_text`](mt_gateway_button_text)
 - [`mt_paypal_form`](mt_paypal_form)
 - [`mt_paypal_item_name`](mt_paypal_item_name)
 

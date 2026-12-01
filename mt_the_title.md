@@ -25,7 +25,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-cart.php:1035](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L1035)
+- [src/mt-cart.php:1043](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L1043)
 ```php
 apply_filters( 'mt_the_title', $event_title, $event )
 ```
