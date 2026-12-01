@@ -27,7 +27,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-cart.php:350](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L350)
+- [src/mt-cart.php:349](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L349)
 ```php
 apply_filters( 'mt_shipping_note', $shipping_note, $show_shipping, 'input' )
 ```

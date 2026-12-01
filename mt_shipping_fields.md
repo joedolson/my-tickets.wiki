@@ -22,7 +22,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-cart.php:385](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L385)
+- [src/mt-cart.php:384](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L384)
 ```php
 apply_filters( 'mt_shipping_fields', $output, $argument )
 ```

@@ -37,7 +37,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-cart.php:1185](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L1185)
+- [src/mt-cart.php:1184](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L1184)
 ```php
 apply_filters( 'mt_show_in_cart_fields', '', $event_id, $payment, $type, $count, $format )
 ```

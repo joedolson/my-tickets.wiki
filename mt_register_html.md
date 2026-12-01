@@ -16,7 +16,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-cart.php:191](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L191)
+- [src/mt-cart.php:190](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L190)
 ```php
 apply_filters( 'mt_register_html', "<a href='" . wp_registration_url() . "'>" . __( 'Create an account', 'my-tickets' ) . '</a>' )
 ```

@@ -24,7 +24,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-cart.php:161](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L161)
+- [src/mt-cart.php:160](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L160)
 ```php
 apply_filters( 'mt_filter_custom_field_output', $custom_fields, $cart, $context )
 ```
