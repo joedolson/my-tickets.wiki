@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-notifications.php:979](https://github.com/joedolson/my-tickets/blob/master/src/mt-notifications.php#L979)
+- [src/mt-notifications.php:980](https://github.com/joedolson/my-tickets/blob/master/src/mt-notifications.php#L980)
 ```php
 apply_filters(
 			'mt_closure_subject',

@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-notifications.php:1071](https://github.com/joedolson/my-tickets/blob/master/src/mt-notifications.php#L1071)
+- [src/mt-notifications.php:1072](https://github.com/joedolson/my-tickets/blob/master/src/mt-notifications.php#L1072)
 ```php
 apply_filters( 'mt_closure_recipient', $email, $event )
 ```

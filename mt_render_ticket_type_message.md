@@ -24,7 +24,7 @@ add_filter(
 
 - [src/mt-cart.php:265](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L265)
 ```php
-apply_filters( 'mt_render_ticket_type_message', "<p class='ticket-type-message'>" . $return . '</p>', $type )
+apply_filters( 'mt_render_ticket_type_message', '<p class="ticket-type-message">' . $return . '</p>', $type )
 ```
 
 

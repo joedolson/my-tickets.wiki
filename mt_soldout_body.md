@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-notifications.php:1049](https://github.com/joedolson/my-tickets/blob/master/src/mt-notifications.php#L1049)
+- [src/mt-notifications.php:1050](https://github.com/joedolson/my-tickets/blob/master/src/mt-notifications.php#L1050)
 ```php
 apply_filters(
 			'mt_soldout_body',

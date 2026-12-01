@@ -24,7 +24,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-cart.php:1304](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L1304)
+- [src/mt-cart.php:1305](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L1305)
 ```php
 apply_filters( 'mt_custom_notices', '', $cart, $mt_gateway )
 ```

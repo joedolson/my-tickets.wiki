@@ -28,27 +28,27 @@ add_filter(
 
 ## Files
 
-- [src/mt-notifications.php:467](https://github.com/joedolson/my-tickets/blob/master/src/mt-notifications.php#L467)
+- [src/mt-notifications.php:468](https://github.com/joedolson/my-tickets/blob/master/src/mt-notifications.php#L468)
 ```php
 apply_filters( 'mt_format_array', '', 'tickets', $ticket_array, $id, 'email' )
 ```
 
-- [src/mt-notifications.php:468](https://github.com/joedolson/my-tickets/blob/master/src/mt-notifications.php#L468)
+- [src/mt-notifications.php:469](https://github.com/joedolson/my-tickets/blob/master/src/mt-notifications.php#L469)
 ```php
 apply_filters( 'mt_format_array', '', 'ticket_ids', array_keys( $ticket_array ), $id, 'email' )
 ```
 
-- [src/mt-notifications.php:491](https://github.com/joedolson/my-tickets/blob/master/src/mt-notifications.php#L491)
+- [src/mt-notifications.php:492](https://github.com/joedolson/my-tickets/blob/master/src/mt-notifications.php#L492)
 ```php
 apply_filters( 'mt_format_array', '', 'purchase', $purchased, $id, 'email' )
 ```
 
-- [src/mt-notifications.php:501](https://github.com/joedolson/my-tickets/blob/master/src/mt-notifications.php#L501)
+- [src/mt-notifications.php:502](https://github.com/joedolson/my-tickets/blob/master/src/mt-notifications.php#L502)
 ```php
 apply_filters( 'mt_format_array', '', 'address', $address, $id, 'email' )
 ```
 
-- [src/mt-notifications.php:502](https://github.com/joedolson/my-tickets/blob/master/src/mt-notifications.php#L502)
+- [src/mt-notifications.php:503](https://github.com/joedolson/my-tickets/blob/master/src/mt-notifications.php#L503)
 ```php
 apply_filters( 'mt_format_array', '', 'transaction', $transaction_data, $id, 'email' )
 ```
