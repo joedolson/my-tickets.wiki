@@ -22,7 +22,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-notifications.php:534](https://github.com/joedolson/my-tickets/blob/master/src/mt-notifications.php#L534)
+- [src/mt-notifications.php:536](https://github.com/joedolson/my-tickets/blob/master/src/mt-notifications.php#L536)
 ```php
 apply_filters( 'mt_notifications_data', $data, $details )
 ```
