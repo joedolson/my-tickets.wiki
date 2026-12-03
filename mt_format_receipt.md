@@ -16,7 +16,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-notifications.php:494](https://github.com/joedolson/my-tickets/blob/master/src/mt-notifications.php#L494)
+- [src/mt-notifications.php:496](https://github.com/joedolson/my-tickets/blob/master/src/mt-notifications.php#L496)
 ```php
 apply_filters( 'mt_format_receipt', $receipt )
 ```

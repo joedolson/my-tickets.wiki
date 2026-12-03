@@ -33,12 +33,12 @@ apply_filters( 'mt_modify_email_body', $body, 'purchaser' )
 apply_filters( 'mt_modify_email_body', $body )
 ```
 
-- [src/mt-notifications.php:663](https://github.com/joedolson/my-tickets/blob/master/src/mt-notifications.php#L663)
+- [src/mt-notifications.php:665](https://github.com/joedolson/my-tickets/blob/master/src/mt-notifications.php#L665)
 ```php
 apply_filters( 'mt_modify_email_body', $body, 'purchaser' )
 ```
 
-- [src/mt-notifications.php:1074](https://github.com/joedolson/my-tickets/blob/master/src/mt-notifications.php#L1074)
+- [src/mt-notifications.php:1076](https://github.com/joedolson/my-tickets/blob/master/src/mt-notifications.php#L1076)
 ```php
 apply_filters( 'mt_modify_email_body', $body, 'admin' )
 ```

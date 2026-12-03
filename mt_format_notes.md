@@ -24,7 +24,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-notifications.php:515](https://github.com/joedolson/my-tickets/blob/master/src/mt-notifications.php#L515)
+- [src/mt-notifications.php:517](https://github.com/joedolson/my-tickets/blob/master/src/mt-notifications.php#L517)
 ```php
 apply_filters( 'mt_format_notes', '', $purchased, $id )
 ```
