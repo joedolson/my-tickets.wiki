@@ -35,7 +35,7 @@ apply_filters( 'mt_the_title', $event_title, $event )
 apply_filters( 'mt_the_title', $post->post_title, $post )
 ```
 
-- [src/mt-templating.php:590](https://github.com/joedolson/my-tickets/blob/master/src/mt-templating.php#L590)
+- [src/mt-templating.php:592](https://github.com/joedolson/my-tickets/blob/master/src/mt-templating.php#L592)
 ```php
 apply_filters( 'mt_the_title', $ticket->post_title, $ticket )
 ```

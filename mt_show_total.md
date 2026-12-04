@@ -25,7 +25,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-templating.php:253](https://github.com/joedolson/my-tickets/blob/master/src/mt-templating.php#L253)
+- [src/mt-templating.php:255](https://github.com/joedolson/my-tickets/blob/master/src/mt-templating.php#L255)
 ```php
 apply_filters( 'mt_show_total', $total, $receipt->ID )
 ```
