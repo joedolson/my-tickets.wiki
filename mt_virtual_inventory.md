@@ -31,7 +31,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-cart-handler.php:411](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart-handler.php#L411)
+- [src/mt-cart-handler.php:412](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart-handler.php#L412)
 ```php
 apply_filters( 'mt_virtual_inventory', $virtual_inventory, $event_id, $registration )
 ```

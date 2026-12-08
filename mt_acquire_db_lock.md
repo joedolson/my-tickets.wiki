@@ -31,7 +31,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-cart-handler.php:497](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart-handler.php#L497)
+- [src/mt-cart-handler.php:498](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart-handler.php#L498)
 ```php
 apply_filters( 'mt_acquire_db_lock', $acquired, $lock_name, $timeout )
 ```
