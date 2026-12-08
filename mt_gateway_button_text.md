@@ -27,7 +27,7 @@ add_filter(
 apply_filters( 'mt_gateway_button_text', __( 'Complete Reservation', 'my-tickets' ), $gateway )
 ```
 
-- [src/gateways/paypal.php:267](https://github.com/joedolson/my-tickets/blob/master/src/gateways/paypal.php#L267)
+- [src/gateways/paypal.php:262](https://github.com/joedolson/my-tickets/blob/master/src/gateways/paypal.php#L262)
 ```php
 apply_filters( 'mt_gateway_button_text', __( 'Make Payment through PayPal', 'my-tickets' ), $gateway )
 ```
