@@ -29,7 +29,12 @@ add_filter(
 apply_filters( 'mt_custom_charges', 0, $cart, $mt_gateway )
 ```
 
-- [src/gateways/offline.php:117](https://github.com/joedolson/my-tickets/blob/master/src/gateways/offline.php#L117)
+- [src/gateways/offline.php:112](https://github.com/joedolson/my-tickets/blob/master/src/gateways/offline.php#L112)
+```php
+apply_filters( 'mt_custom_charges', 0, $cart, 'offline' )
+```
+
+- [src/gateways/offline.php:126](https://github.com/joedolson/my-tickets/blob/master/src/gateways/offline.php#L126)
 ```php
 apply_filters( 'mt_custom_charges', 0, $cart, 'offline' )
 ```

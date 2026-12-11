@@ -31,7 +31,7 @@ add_action(
 do_action( 'mt_save_payment_fields', $payment_id, $post, $purchased )
 ```
 
-- [src/mt-cpt.php:722](https://github.com/joedolson/my-tickets/blob/master/src/mt-cpt.php#L722)
+- [src/mt-cpt.php:729](https://github.com/joedolson/my-tickets/blob/master/src/mt-cpt.php#L729)
 ```php
 do_action( 'mt_save_payment_fields', $id, $_POST, $purchased )
 ```

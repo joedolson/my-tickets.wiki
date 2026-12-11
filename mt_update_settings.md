@@ -22,12 +22,12 @@ add_filter(
 
 ## Files
 
-- [src/mt-settings.php:114](https://github.com/joedolson/my-tickets/blob/master/src/mt-settings.php#L114)
+- [src/mt-settings.php:116](https://github.com/joedolson/my-tickets/blob/master/src/mt-settings.php#L116)
 ```php
 apply_filters( 'mt_update_settings', $settings, $post )
 ```
 
-- [src/mt-settings.php:117](https://github.com/joedolson/my-tickets/blob/master/src/mt-settings.php#L117)
+- [src/mt-settings.php:119](https://github.com/joedolson/my-tickets/blob/master/src/mt-settings.php#L119)
 ```php
 apply_filters( 'mt_update_settings', '', $post )
 ```
