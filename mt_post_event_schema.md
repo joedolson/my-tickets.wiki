@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-schema.php:158](https://github.com/joedolson/my-tickets/blob/master/src/mt-schema.php#L158)
+- [src/mt-schema.php:161](https://github.com/joedolson/my-tickets/blob/master/src/mt-schema.php#L161)
 ```php
 apply_filters( 'mt_post_event_schema', $schema, $post_id )
 ```
