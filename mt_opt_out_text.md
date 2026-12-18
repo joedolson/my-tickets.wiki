@@ -6,8 +6,8 @@ add_filter(
     function(
         $opt_out,
         $opt_out_url,
-        $event_id,
-        string $bulk
+        $id,
+        string $single
     ) {
         // Your code here.
         return $opt_out;
@@ -21,19 +21,19 @@ add_filter(
 
 - `$opt_out`
 - `$opt_out_url`
-- `$event_id` Other variable names: `$id`
-- *`string`* `$bulk` Other variable names: `$single`
+- `$id` Other variable names: `$event_id`
+- *`string`* `$single` Other variable names: `$bulk`
 
 ## Files
-
-- [src/mt-reports.php:1528](https://github.com/joedolson/my-tickets/blob/master/src/mt-reports.php#L1528)
-```php
-apply_filters( 'mt_opt_out_text', $opt_out, $opt_out_url, $event_id, 'bulk' )
-```
 
 - [src/mt-cpt.php:109](https://github.com/joedolson/my-tickets/blob/master/src/mt-cpt.php#L109)
 ```php
 apply_filters( 'mt_opt_out_text', $opt_out, $opt_out_url, $id, 'single' )
+```
+
+- [src/mt-reports.php:1528](https://github.com/joedolson/my-tickets/blob/master/src/mt-reports.php#L1528)
+```php
+apply_filters( 'mt_opt_out_text', $opt_out, $opt_out_url, $event_id, 'bulk' )
 ```
 
 

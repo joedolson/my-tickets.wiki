@@ -4,11 +4,11 @@
 add_filter(
    'mt_gateway_button_text',
     function(
-        string $make_payment_through_paypal,
+        string $complete_reservation,
         $gateway
     ) {
         // Your code here.
-        return $make_payment_through_paypal;
+        return $complete_reservation;
     },
     10,
     2
@@ -17,19 +17,19 @@ add_filter(
 
 ## Parameters
 
-- *`string`* `$make_payment_through_paypal` Other variable names: `$complete_reservation`
+- *`string`* `$complete_reservation` Other variable names: `$make_payment_through_paypal`
 - `$gateway`
 
 ## Files
 
-- [src/gateways/paypal.php:262](https://github.com/joedolson/my-tickets/blob/master/src/gateways/paypal.php#L262)
-```php
-apply_filters( 'mt_gateway_button_text', __( 'Make Payment through PayPal', 'my-tickets' ), $gateway )
-```
-
 - [src/gateways/offline.php:91](https://github.com/joedolson/my-tickets/blob/master/src/gateways/offline.php#L91)
 ```php
 apply_filters( 'mt_gateway_button_text', __( 'Complete Reservation', 'my-tickets' ), $gateway )
+```
+
+- [src/gateways/paypal.php:262](https://github.com/joedolson/my-tickets/blob/master/src/gateways/paypal.php#L262)
+```php
+apply_filters( 'mt_gateway_button_text', __( 'Make Payment through PayPal', 'my-tickets' ), $gateway )
 ```
 
 

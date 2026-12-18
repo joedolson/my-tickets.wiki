@@ -76,9 +76,7 @@
 ## mt-cart.php
 
 - [`mt_address_legend`](mt_address_legend) Filter the legend text for the shipping address fieldset.
-- [`mt_apply_total_discount`](mt_apply_total_discount)
 - [`mt_cart_custom_confirmations`](mt_cart_custom_confirmations) Filter cart custom field confirmations when generating the payment confirmation screen.
-- [`mt_cart_custom_fields`](mt_cart_custom_fields) Filter cart custom fields when generating template tags.
 - [`mt_cart_datetime`](mt_cart_datetime)
 - [`mt_cart_handling_text`](mt_cart_handling_text)
 - [`mt_cart_hidden_fields`](mt_cart_hidden_fields)
@@ -91,7 +89,6 @@
 - [`mt_confirmed_transaction_before`](mt_confirmed_transaction_before) Filter messages shown above a transaction that has been confirmed.
 - [`mt_content_after_cart`](mt_content_after_cart)
 - [`mt_content_before_cart`](mt_content_before_cart)
-- [`mt_custom_charges`](mt_custom_charges)
 - [`mt_custom_notices`](mt_custom_notices)
 - [`mt_filter_custom_field_output`](mt_filter_custom_field_output)
 - [`mt_form_wrapper`](mt_form_wrapper)
@@ -117,7 +114,6 @@
 - [`mt_show_in_cart_fields`](mt_show_in_cart_fields) Show custom fields associated with individual cart items.
 - [`mt_show_shipping_address`](mt_show_shipping_address) Filter whether to show the shipping address fields, ignoring other settings.
 - [`mt_submit_button_text`](mt_submit_button_text) Filter the submit button text.
-- [`mt_the_title`](mt_the_title) Filter the event title as shown on tickets.
 - [`mt_ticket_sales_closed`](mt_ticket_sales_closed) Executed an action when ticket sales are transitioned from open to closed.
 - [`mt_ticket_type_close_sales`](mt_ticket_type_close_sales) Executed an action when ticket sales are transitioned from open to closed for a specific ticket type.
 - [`mt_ticketing_availability`](mt_ticketing_availability)
@@ -126,6 +122,8 @@
 
 - [`mt_add_custom_fields`](mt_add_custom_fields)
 - [`mt_format_transaction`](mt_format_transaction)
+- [`mt_modify_email_body`](mt_modify_email_body) Filter the recipient of admin closure and sold out email notifications.
+- [`mt_opt_out_text`](mt_opt_out_text)
 - [`mt_payment_purchase_information_bottom`](mt_payment_purchase_information_bottom) Append data at the bottom of the payment information sidebar.
 - [`mt_payment_purchase_information_top`](mt_payment_purchase_information_top) Append data at the top of the payment information sidebar.
 - [`mt_registration_tickets_options`](mt_registration_tickets_options) Filter ticketing options available.
@@ -151,6 +149,7 @@
 ## mt-notifications.php
 
 - [`mt_admin_email_sent`](mt_admin_email_sent) Action triggered after admin email is sent.
+- [`mt_apply_total_discount`](mt_apply_total_discount)
 - [`mt_closure_body`](mt_closure_body) Filter the "ticket sales closed" email body sent to administrators.
 - [`mt_closure_recipient`](mt_closure_recipient) Filter the recipient of admin closure and sold out email notifications.
 - [`mt_closure_subject`](mt_closure_subject) Filter the "ticket sales closed" email subject sent to administrators.
@@ -205,15 +204,20 @@
 - [`mt_default_report_start_date`](mt_default_report_start_date) Set default report start date for initial view on reports by time.
 - [`mt_format_report_field`](mt_format_report_field) Apply custom formatting on a custom field value in reports.
 - [`mt_header_columns`](mt_header_columns) Filter the column headers.
-- [`mt_modify_email_body`](mt_modify_email_body) Filter the recipient of admin closure and sold out email notifications.
-- [`mt_opt_out_text`](mt_opt_out_text)
 - [`mt_printable_report_back`](mt_printable_report_back)
 - [`mt_reports_age_limit`](mt_reports_age_limit) Filter the event age limit applied for showing events in the reports dropdown.
 - [`mt_select_events_args`](mt_select_events_args) Filter the arguments used to select events shown in the reports dropdown.
 - [`mt_select_events_count`](mt_select_events_count)
+- [`mt_the_title`](mt_the_title) Filter the event title as shown on tickets.
+
+## mt-schema.php
+
+- [`mt_offers_schema`](mt_offers_schema) Filter the Schema.org Offer data for a ticketed post.
+- [`mt_post_event_schema`](mt_post_event_schema) Filter Schema.org Event data for a ticketed post that is not a My Calendar event.
 
 ## mt-settings.php
 
+- [`mt_cart_custom_fields`](mt_cart_custom_fields) Filter cart custom fields when generating the shopping cart.
 - [`mt_datepicker_html`](mt_datepicker_html) Filter the My Tickets datepicker output.
 - [`mt_display_tags`](mt_display_tags)
 - [`mt_license_fields`](mt_license_fields)
@@ -267,11 +271,12 @@
 
 ## offline.php
 
+- [`mt_custom_charges`](mt_custom_charges)
+- [`mt_gateway_button_text`](mt_gateway_button_text)
 - [`mt_offline_form`](mt_offline_form)
 
 ## paypal.php
 
-- [`mt_gateway_button_text`](mt_gateway_button_text)
 - [`mt_paypal_form`](mt_paypal_form)
 - [`mt_paypal_item_name`](mt_paypal_item_name)
 

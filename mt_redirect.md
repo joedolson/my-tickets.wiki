@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [src/my-tickets.php:537](https://github.com/joedolson/my-tickets/blob/master/src/my-tickets.php#L537)
+- [src/my-tickets.php:538](https://github.com/joedolson/my-tickets/blob/master/src/my-tickets.php#L538)
 ```php
 apply_filters( 'mt_redirect', $redirect )
 ```
