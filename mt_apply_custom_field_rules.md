@@ -31,7 +31,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-fields-api.php:132](https://github.com/joedolson/my-tickets/blob/master/src/mt-fields-api.php#L132)
+- [src/mt-fields-api.php:143](https://github.com/joedolson/my-tickets/blob/master/src/mt-fields-api.php#L143)
 ```php
 apply_filters( 'mt_apply_custom_field_rules', $return, $field, $event_id )
 ```

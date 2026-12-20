@@ -22,7 +22,7 @@ add_filter(
 
 ## Files
 
-- [src/mt-cart-handler.php:792](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart-handler.php#L792)
+- [src/mt-cart-handler.php:799](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart-handler.php#L799)
 ```php
 apply_filters( 'mt_generate_ticket_id', $hash, $args )
 ```

@@ -38,7 +38,7 @@ apply_filters( 'mt_modify_email_body', $body, 'purchaser' )
 apply_filters( 'mt_modify_email_body', $body, 'admin' )
 ```
 
-- [src/mt-reports.php:1539](https://github.com/joedolson/my-tickets/blob/master/src/mt-reports.php#L1539)
+- [src/mt-reports.php:1540](https://github.com/joedolson/my-tickets/blob/master/src/mt-reports.php#L1540)
 ```php
 apply_filters( 'mt_modify_email_body', $body, 'purchaser' )
 ```

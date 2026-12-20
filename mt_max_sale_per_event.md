@@ -19,12 +19,12 @@ add_filter(
 
 ## Files
 
-- [src/mt-cart.php:1154](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L1154)
+- [src/mt-add-to-cart.php:653](https://github.com/joedolson/my-tickets/blob/master/src/mt-add-to-cart.php#L653)
 ```php
 apply_filters( 'mt_max_sale_per_event', false )
 ```
 
-- [src/mt-add-to-cart.php:653](https://github.com/joedolson/my-tickets/blob/master/src/mt-add-to-cart.php#L653)
+- [src/mt-cart.php:1154](https://github.com/joedolson/my-tickets/blob/master/src/mt-cart.php#L1154)
 ```php
 apply_filters( 'mt_max_sale_per_event', false )
 ```
