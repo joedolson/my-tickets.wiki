@@ -22,7 +22,7 @@ add_filter(
 
 ## Files
 
-- [src/gateways/paypal.php:236](https://github.com/joedolson/my-tickets/blob/master/src/gateways/paypal.php#L236)
+- [src/gateways/paypal.php:239](https://github.com/joedolson/my-tickets/blob/master/src/gateways/paypal.php#L239)
 ```php
 apply_filters( 'mt_paypal_item_name', sprintf( __( '%1$s Order from %2$s', 'my-tickets' ), get_option( 'blogname' ), $purchaser ), $payment_id )
 ```
