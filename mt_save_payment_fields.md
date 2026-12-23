@@ -26,7 +26,7 @@ add_action(
 
 ## Files
 
-- [src/mt-cpt.php:729](https://github.com/joedolson/my-tickets/blob/master/src/mt-cpt.php#L729)
+- [src/mt-cpt.php:732](https://github.com/joedolson/my-tickets/blob/master/src/mt-cpt.php#L732)
 ```php
 do_action( 'mt_save_payment_fields', $id, $_POST, $purchased )
 ```
